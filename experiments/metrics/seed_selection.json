@@ -1,0 +1,10 @@
+{
+  "chosen_ms": "MS-4-kmeans",
+  "rule": "Minimum validation CE among reference and its one-factor ablations; no test access",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "baseline": "Single-codebook VQ K512, matched initialization/order seed within each pair"
+}

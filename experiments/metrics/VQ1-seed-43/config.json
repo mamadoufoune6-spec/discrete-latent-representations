@@ -1,0 +1,13 @@
+{
+  "name": "VQ1-seed-43",
+  "family": "rvq",
+  "scales": [
+    128
+  ],
+  "seed": 43,
+  "beta": 0.25,
+  "weighting": "sum",
+  "initialization": "gaussian",
+  "codebook_size": 512,
+  "epochs": 3
+}

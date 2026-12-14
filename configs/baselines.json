@@ -1,0 +1,44 @@
+[
+  {
+    "name": "RVQ-1",
+    "family": "rvq",
+    "scales": [
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "RVQ-2",
+    "family": "rvq",
+    "scales": [
+      128,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "RVQ-3",
+    "family": "rvq",
+    "scales": [
+      128,
+      128,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  }
+]

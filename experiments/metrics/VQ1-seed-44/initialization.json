@@ -1,0 +1,11 @@
+{
+  "encoder_sha256": "9a1c69c74e07f60e81e773e1d4cca9ce5d1407a5f1724bf6548c6722c4321383",
+  "decoder_sha256": "c1f07e4af00932dbe86e520476e7a7770efdd67f555df0ff6523e642313afa18",
+  "codebooks_sha256": [
+    "1bb07478cb689edce1ab09f6803d9bed2a1c0508bd8e6d1ca6764b8d7f4ffec2"
+  ],
+  "calibration": [],
+  "after_calibration_sha256": [
+    "1bb07478cb689edce1ab09f6803d9bed2a1c0508bd8e6d1ca6764b8d7f4ffec2"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "Salesforce/wikitext",
+  "dataset_config": "wikitext-2-raw-v1",
+  "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "preprocessing": "Join official split text rows with newline; saved training-only BPE; complete non-overlapping windows; targets X",
+  "vocabulary_size": 32000,
+  "sequence_length": 128,
+  "embedding_dim": 256,
+  "hidden_dim": 512,
+  "batch_size": 8,
+  "epochs_per_arm": 3,
+  "primary_codebook_size": 512,
+  "primary_beta": 0.25,
+  "primary_seed": 42,
+  "shuffle_seed": "model seed + 1",
+  "codebook_seed": "model seed + 1000 + stage index",
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "gradient_clipping": null,
+    "scheduler": null
+  },
+  "precision": "float32; highest matmul precision; no AMP",
+  "torch_cpu_threads": 4,
+  "deterministic_algorithms_forced": false,
+  "selection": "Minimum frozen validation reconstruction CE within the declared candidate set",
+  "calibration": "For sampled/kmeans initialization only: first 256 complete training windows; max 8192 latent positions per stage; residual-appropriate sequential initialization; ten Lloyd iterations for kmeans",
+  "progressive": "Prefix-only inference using decoder trained on complete code sum",
+  "publication": "Local experiment only; no GitHub push authorized"
+}

@@ -1,0 +1,319 @@
+{
+  "loss": 4.029113938611922,
+  "reconstruction_ce": 2.8757550387632174,
+  "accuracy": 0.49880524235355106,
+  "quantization_loss": 1.1533588909188226,
+  "tokens": 246912,
+  "sequences": 1929,
+  "exact_sequence_accuracy": 0.0,
+  "reconstruction_perplexity": 17.738812557525872,
+  "encoder_rms": 0.9998781643920309,
+  "quantized_rms": 0.7267052367196839,
+  "stages": [
+    {
+      "codebook_loss": 0.5620043923534712,
+      "commitment_loss": 0.5620043923534712,
+      "weighted_commitment_loss": 0.1405010980883678,
+      "raw_quantization_loss": 0.7025054904572886,
+      "objective_weight": 1.0,
+      "quantization_loss": 0.7025054904572886,
+      "pooled_residual_mse": 0.9997563436279772,
+      "residual_before_mse": 0.9997563436279772,
+      "residual_after_mse": 0.5620043923534712,
+      "scale": 128,
+      "assignment_counts": [
+        0,
+        0,
+        0,
+        20533,
+        1133,
+        1942,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3124,
+        24452,
+        18655,
+        83,
+        3705,
+        2028,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3209,
+        0,
+        7252,
+        15712,
+        0,
+        0,
+        14344,
+        218,
+        0,
+        7072,
+        0,
+        0,
+        12238,
+        7676,
+        11581,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        108,
+        13001,
+        6795,
+        20,
+        0,
+        0,
+        7752,
+        0,
+        0,
+        0,
+        20737,
+        9081,
+        14921,
+        11,
+        16470,
+        0,
+        2403,
+        653,
+        0
+      ],
+      "assignment_total": 246912,
+      "active_codes": 31,
+      "unused_codes": 33,
+      "entropy_bits_per_code": 4.2861364234728745,
+      "assignment_perplexity": 19.509926306781654,
+      "selected_code_rms": 0.5051842835098038,
+      "codebook_rms": 0.33492123115465205
+    },
+    {
+      "codebook_loss": 0.3606827205917018,
+      "commitment_loss": 0.3606827205917018,
+      "weighted_commitment_loss": 0.09017068014792545,
+      "raw_quantization_loss": 0.45085340046153405,
+      "objective_weight": 1.0,
+      "quantization_loss": 0.45085340046153405,
+      "pooled_residual_mse": 0.5620043923534712,
+      "residual_before_mse": 0.5620043923534712,
+      "residual_after_mse": 0.3606827205917018,
+      "scale": 128,
+      "assignment_counts": [
+        3942,
+        182,
+        0,
+        0,
+        0,
+        2004,
+        11121,
+        0,
+        3928,
+        6868,
+        0,
+        1424,
+        0,
+        6607,
+        13105,
+        1598,
+        0,
+        0,
+        14565,
+        0,
+        0,
+        8394,
+        5283,
+        13527,
+        0,
+        10150,
+        0,
+        2152,
+        7944,
+        4112,
+        9002,
+        2015,
+        4815,
+        18394,
+        0,
+        0,
+        3629,
+        0,
+        7915,
+        386,
+        6172,
+        0,
+        9751,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        577,
+        109,
+        3600,
+        0,
+        0,
+        0,
+        4963,
+        427,
+        45935,
+        8558,
+        0,
+        0,
+        3563,
+        0,
+        195
+      ],
+      "assignment_total": 246912,
+      "active_codes": 36,
+      "unused_codes": 28,
+      "entropy_bits_per_code": 4.476231107458307,
+      "assignment_perplexity": 22.25767675204446,
+      "selected_code_rms": 0.3927707286377576,
+      "codebook_rms": 0.3016424236229163
+    }
+  ],
+  "marginal_entropy_estimate_bits_per_token": 8.762367530931183,
+  "frequency_groups": {
+    "unseen": {
+      "tokens": 98,
+      "accuracy": 0.0,
+      "reconstruction_ce": 29.24778702794289,
+      "reconstruction_perplexity": 5036774575372.878
+    },
+    "1-9": {
+      "tokens": 7632,
+      "accuracy": 0.0,
+      "reconstruction_ce": 9.220172395746163,
+      "reconstruction_perplexity": 10098.80516913967
+    },
+    "10-99": {
+      "tokens": 51488,
+      "accuracy": 0.0028161901802361716,
+      "reconstruction_ce": 6.831319666708975,
+      "reconstruction_perplexity": 926.4125619674913
+    },
+    "100-999": {
+      "tokens": 70075,
+      "accuracy": 0.15686050660007136,
+      "reconstruction_ce": 3.7004388891540594,
+      "reconstruction_perplexity": 40.46506013938643
+    },
+    "1000+": {
+      "tokens": 117619,
+      "accuracy": 0.9524311548304271,
+      "reconstruction_ce": 0.2192209057594718,
+      "reconstruction_perplexity": 1.2451062974618403
+    }
+  },
+  "seen_accuracy": 0.4990032980300955,
+  "unseen_accuracy": 0.0,
+  "seconds": 4.745555200002855,
+  "phase": "selected_checkpoint_frozen",
+  "decoder_output_types": 496,
+  "codes_only_prediction_disagreements": 0,
+  "max_ste_vs_lookup_latent_error": 2.384185791015625e-07,
+  "progressive": [
+    {
+      "scale": 128,
+      "codes_per_sequence": 128,
+      "nominal_bits_per_token": 6.0,
+      "reconstruction_ce": 5.75874956115161,
+      "accuracy": 0.16134898263348885,
+      "exact_sequence_accuracy": 0.0,
+      "frequency_group_accuracy": {
+        "unseen": {
+          "tokens": 98,
+          "accuracy": 0.0
+        },
+        "1-9": {
+          "tokens": 7632,
+          "accuracy": 0.0
+        },
+        "10-99": {
+          "tokens": 51488,
+          "accuracy": 0.000485550031075202
+        },
+        "100-999": {
+          "tokens": 70075,
+          "accuracy": 0.011387798787013913
+        },
+        "1000+": {
+          "tokens": 117619,
+          "accuracy": 0.33171511405470205
+        }
+      },
+      "diagnostic": "Prefix inference with full-code-trained decoder, not progressive training"
+    },
+    {
+      "scale": 128,
+      "codes_per_sequence": 256,
+      "nominal_bits_per_token": 12.0,
+      "reconstruction_ce": 2.8757550526060793,
+      "accuracy": 0.49880524235355106,
+      "exact_sequence_accuracy": 0.0,
+      "frequency_group_accuracy": {
+        "unseen": {
+          "tokens": 98,
+          "accuracy": 0.0
+        },
+        "1-9": {
+          "tokens": 7632,
+          "accuracy": 0.0
+        },
+        "10-99": {
+          "tokens": 51488,
+          "accuracy": 0.0028161901802361716
+        },
+        "100-999": {
+          "tokens": 70075,
+          "accuracy": 0.15686050660007136
+        },
+        "1000+": {
+          "tokens": 117619,
+          "accuracy": 0.9524311548304271
+        }
+      },
+      "diagnostic": "Prefix inference with full-code-trained decoder, not progressive training"
+    }
+  ],
+  "cross_scale_conditional_entropy": [
+    {
+      "coarser_scale": 128,
+      "finer_scale": 128,
+      "assignments": 246912,
+      "observed_pairs": 557,
+      "observations_per_observed_pair": 443.2890484739677,
+      "conditional_entropy_bits": 3.4199167584037102,
+      "omitted_for_sparse_support": false,
+      "note": "Plug-in conditional H(fine|aligned coarse), not joint stream entropy or achieved code rate."
+    }
+  ],
+  "sequence_bootstrap_accuracy_95_interval": [
+    0.4963300690124417,
+    0.5009850675544324
+  ],
+  "bootstrap_note": "500 resamples of fixed-checkpoint windows; does not quantify training-seed uncertainty or document dependence.",
+  "latency": {
+    "batch_size": 8,
+    "sequence_length": 128,
+    "repetitions": 25,
+    "quantization_ms": 1.1490079993382096,
+    "decoder_ms": 1.3471160002518445,
+    "indices_lookup_plus_decoder_ms": 1.4145960006862879,
+    "note": "Warm GPU/CPU batch latency; diagnostics hooks removed; not end-to-end tokenization time."
+  },
+  "parameter_bytes_float32": 100141056,
+  "decoder_and_codebooks_parameter_bytes": 66321408,
+  "index_archive_bytes": 3952829,
+  "index_archive_bits_per_token": 128.07247926386728,
+  "index_archive_note": "Actual int64 torch container size; excludes model/tokenizer; not bit packed."
+}

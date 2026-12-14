@@ -1,0 +1,70 @@
+{
+  "dataset": "Salesforce/wikitext",
+  "configuration": "wikitext-2-raw-v1",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "credit": "Wikipedia contributors; WikiText dataset introduced by Stephen Merity, Caiming Xiong, James Bradbury and Richard Socher",
+  "license_notice": "See NOTICE.md and the pinned dataset card; upstream metadata CC-BY-SA-3.0/GFDL, prose links CC-BY-SA-4.0.",
+  "modifications": "WikiText preprocessing; newline joining; fixed BPE-token windows; separately labelled model reconstructions.",
+  "examples": {
+    "validation": {
+      "text_sha256": "714a24a5de7459876f7cfdc64837e551dd7cde2a51f95b763ee083fff273e307",
+      "windows": {
+        "0": {
+          "source_title": "Homarus gammarus",
+          "source_url": "https://en.wikipedia.org/wiki/Homarus_gammarus",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=Homarus%20gammarus&action=history"
+        },
+        "482": {
+          "source_title": "New Jersey Route 29",
+          "source_url": "https://en.wikipedia.org/wiki/New_Jersey_Route_29",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=New%20Jersey%20Route%2029&action=history"
+        },
+        "964": {
+          "source_title": "1888–89 New Zealand Native football team",
+          "source_url": "https://en.wikipedia.org/wiki/1888%E2%80%9389_New_Zealand_Native_football_team",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=1888%E2%80%9389%20New%20Zealand%20Native%20football%20team&action=history"
+        },
+        "1446": {
+          "source_title": "Military history of Australia",
+          "source_url": "https://en.wikipedia.org/wiki/Military_history_of_Australia",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=Military%20history%20of%20Australia&action=history"
+        },
+        "1928": {
+          "source_title": "Rakie Ayola",
+          "source_url": "https://en.wikipedia.org/wiki/Rakie_Ayola",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=Rakie%20Ayola&action=history"
+        }
+      }
+    },
+    "test": {
+      "text_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+      "windows": {
+        "0": {
+          "source_title": "Robert Boulter",
+          "source_url": "https://en.wikipedia.org/wiki/Robert_Boulter",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=Robert%20Boulter&action=history"
+        },
+        "548": {
+          "source_title": "Ben Amos",
+          "source_url": "https://en.wikipedia.org/wiki/Ben_Amos",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=Ben%20Amos&action=history"
+        },
+        "1097": {
+          "source_title": "The Snowmen",
+          "source_url": "https://en.wikipedia.org/wiki/The_Snowmen",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=The%20Snowmen&action=history"
+        },
+        "1645": {
+          "source_title": "Manila",
+          "source_url": "https://en.wikipedia.org/wiki/Manila",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=Manila&action=history"
+        },
+        "2193": {
+          "source_title": "The Hustler (film)",
+          "source_url": "https://en.wikipedia.org/wiki/The_Hustler_%28film%29",
+          "contributors_url": "https://en.wikipedia.org/w/index.php?title=The%20Hustler%20%28film%29&action=history"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "MS-4-beta-0.1",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.1,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-beta-0.5",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.5,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-beta-1.0",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 1.0,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-kmeans",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "kmeans",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-mean",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "mean",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-positions",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "positions",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-sampled",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "sampled",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-scaled_gaussian",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "scaled_gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "MS-1",
+  "family": "ms",
+  "scales": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "seed": 42,
+  "beta": 0.25,
+  "weighting": "sum",
+  "initialization": "gaussian",
+  "codebook_size": 512,
+  "epochs": 3
+}

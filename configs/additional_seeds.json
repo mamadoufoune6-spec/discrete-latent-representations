@@ -1,0 +1,58 @@
+[
+  {
+    "name": "MS-4-kmeans-seed-43",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 43,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "kmeans",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4-kmeans-seed-44",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 44,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "kmeans",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "VQ1-seed-43",
+    "family": "rvq",
+    "scales": [
+      128
+    ],
+    "seed": 43,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "VQ1-seed-44",
+    "family": "rvq",
+    "scales": [
+      128
+    ],
+    "seed": 44,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  }
+]

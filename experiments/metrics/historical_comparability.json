@@ -1,0 +1,16 @@
+{
+  "tokenizer": true,
+  "splits": true,
+  "batch_orders": true,
+  "source": {
+    "quantiser.py": true,
+    "vqvae.py": true,
+    "residual_quantisaer.py": true,
+    "rvqvae.py": true
+  },
+  "optimizer": true,
+  "encoder_initialization": true,
+  "decoder_initialization": true,
+  "first_codebook": true,
+  "comparable": true
+}

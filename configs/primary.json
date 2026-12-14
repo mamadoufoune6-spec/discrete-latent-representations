@@ -1,0 +1,78 @@
+[
+  {
+    "name": "MS-1",
+    "family": "ms",
+    "scales": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-2",
+    "family": "ms",
+    "scales": [
+      16,
+      32,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-3",
+    "family": "ms",
+    "scales": [
+      8,
+      16,
+      32,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-4",
+    "family": "ms",
+    "scales": [
+      16,
+      64,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  },
+  {
+    "name": "MS-5",
+    "family": "ms",
+    "scales": [
+      8,
+      128
+    ],
+    "seed": 42,
+    "beta": 0.25,
+    "weighting": "sum",
+    "initialization": "gaussian",
+    "codebook_size": 512,
+    "epochs": 3
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "original_architecture_files": {
+    "quantiser.py": {
+      "sha256": "83969a9e2054e577338f786eae174a1ff95803dd640746d2327e2a67a38b6697",
+      "release_file": "src/quantiser.py"
+    },
+    "vqvae.py": {
+      "sha256": "928ed79491fb5f21f051fd882e79ce79fd2cb848484436633cee38a353e344f7",
+      "release_file": "src/vqvae.py"
+    },
+    "residual_quantisaer.py": {
+      "sha256": "cb27559b37dd7d2c8ad8c0e53664d9e26d611dbcd1d0675c359d43a8eb72acb6",
+      "release_file": "src/residual_quantiser.py"
+    },
+    "rvqvae.py": {
+      "sha256": "45f8ff5d85d74d205f81b1855da9350d9310fecf452a1e51a41ee3a1deecd01c",
+      "release_file": "src/rvq_vae.py"
+    },
+    "multiscale_quantiser.py": {
+      "sha256": "9f5b94de9585f4a2c1e7a60d33e334be59cc9f8219224c681ce299e97fcacbe6",
+      "release_file": "src/multiscale_quantiser.py"
+    },
+    "ms_rvq_vae.py": {
+      "sha256": "b349ab51eb49b9ebef94a1b3841e775c977fb395f6e1101d974a61dcad2b6b70",
+      "release_file": "src/ms_rvq_vae.py"
+    }
+  },
+  "tokenizer_sha256": "77f11532fb39f143b7b2bf340503bb1dfe9c77056385458dc6bf5237bfc93042",
+  "research_dates": [
+    "2026-12-09",
+    "2026-12-14"
+  ],
+  "cleanup": "Remove toy main blocks; normalize filenames/imports; format and add docstrings; preserve parameter graphs and mathematical operations."
+}

@@ -1,0 +1,37 @@
+{
+  "encoder_sha256": "9a1c69c74e07f60e81e773e1d4cca9ce5d1407a5f1724bf6548c6722c4321383",
+  "decoder_sha256": "c1f07e4af00932dbe86e520476e7a7770efdd67f555df0ff6523e642313afa18",
+  "codebooks_sha256": [
+    "1bb07478cb689edce1ab09f6803d9bed2a1c0508bd8e6d1ca6764b8d7f4ffec2",
+    "74fd0a8d1ab2a61423258f00051deba38edb10e36e0b9347cc55e7524d4e1b64",
+    "2b4d5bcc6ab91b621d080261673a9d590920d8f035a673a6f236f0ae2d46d465"
+  ],
+  "calibration": [
+    {
+      "scale": 16,
+      "calibration_sequences": 256,
+      "sampled_positions": 4096,
+      "distinct_centers": 512,
+      "selected_center_rms": 0.46987786889076233
+    },
+    {
+      "scale": 64,
+      "calibration_sequences": 256,
+      "sampled_positions": 8192,
+      "distinct_centers": 512,
+      "selected_center_rms": 0.4998058080673218
+    },
+    {
+      "scale": 128,
+      "calibration_sequences": 256,
+      "sampled_positions": 8192,
+      "distinct_centers": 512,
+      "selected_center_rms": 0.7952136397361755
+    }
+  ],
+  "after_calibration_sha256": [
+    "db09a7c5591c9e3562a9a9782a9bf70154cbed42e63fea2c59080793201d1508",
+    "8d42382b59d2d20b051a06ce40e2f4061a6f7d8221245eaa89aae8fe1a06e16d",
+    "9f64f85130c013f56a51130a9f3dc29c0f770cd89bf93873df96329aef65ea80"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "unit_test_groups_passed": 7,
+  "original_equivalence_cases": 6,
+  "actual_dimension_model_smokes": 3,
+  "primary_manifest_smokes": 5,
+  "engineering_optimizer_steps": 1,
+  "fixture_checkpoint_metrics_reproduced": true,
+  "historical_subset_tokens": 256,
+  "historical_subset_indices_only_disagreements": 0,
+  "historical_full_evaluation_repeated_for_release": false,
+  "original_project_files_unchanged": 914,
+  "concurrent_comment_edits_preserved": [
+    {
+      "path": "src\\multiscale_quantiser.py",
+      "before_sha256": "9f5b94de9585f4a2c1e7a60d33e334be59cc9f8219224c681ce299e97fcacbe6",
+      "current_sha256": "57be322985effce2016ac10aa4a2e1f37fb856dcf8232cd0e6e61dbd2589eef7",
+      "executable_ast_unchanged": true,
+      "handling": "Concurrent comment-only change preserved; no original source overwritten."
+    }
+  ],
+  "original_manifest_method": "SHA-256 below 2 MB; size/mtime_ns above, excluding caches/environment/git metadata",
+  "published_model_records": 22,
+  "new_study_runs_preserved": 19,
+  "all_original_figure_exports_checked": 27,
+  "distinct_public_figures": 9,
+  "readme_figures": 5,
+  "regenerated_figure_exports": 27,
+  "private_patterns_found": 0,
+  "machine_paths_found": 0,
+  "markdown_local_links_checked": 40,
+  "new_dependencies_installed": false,
+  "full_training_experiments_run_for_release": false,
+  "expected_owner": "mamadoufoune6-spec",
+  "visibility": "public"
+}

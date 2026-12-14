@@ -1,0 +1,620 @@
+{"utc": "2026-12-14T16:14:53.287497+00:00", "event": "arm_started", "name": "MS-1", "config": {"name": "MS-1", "family": "ms", "scales": [16, 32, 64, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:14:57.754811+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 250, "reconstruction_ce": 6.399001121520996, "accuracy": 0.302734375}
+{"utc": "2026-12-14T16:15:02.148503+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 500, "reconstruction_ce": 5.694716930389404, "accuracy": 0.34375}
+{"utc": "2026-12-14T16:15:06.500812+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 750, "reconstruction_ce": 4.877418518066406, "accuracy": 0.4521484375}
+{"utc": "2026-12-14T16:15:10.930148+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 1000, "reconstruction_ce": 4.888309001922607, "accuracy": 0.451171875}
+{"utc": "2026-12-14T16:15:15.242611+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 1250, "reconstruction_ce": 4.655172348022461, "accuracy": 0.4677734375}
+{"utc": "2026-12-14T16:15:19.461470+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 1500, "reconstruction_ce": 4.828211784362793, "accuracy": 0.4287109375}
+{"utc": "2026-12-14T16:15:23.681998+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 1750, "reconstruction_ce": 4.075477600097656, "accuracy": 0.498046875}
+{"utc": "2026-12-14T16:15:27.887221+00:00", "event": "progress", "name": "MS-1", "epoch": 1, "step": 2000, "reconstruction_ce": 4.1299848556518555, "accuracy": 0.48046875}
+{"utc": "2026-12-14T16:16:08.331937+00:00", "event": "epoch_completed", "name": "MS-1", "epoch": 1, "validation_ce": 4.114258052772533, "validation_accuracy": 0.4819287843442198, "active_codes": [18, 89, 219, 212], "seconds": 78.4843455000082}
+{"utc": "2026-12-14T16:16:08.563614+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 2250, "reconstruction_ce": 3.90520977973938, "accuracy": 0.5185546875}
+{"utc": "2026-12-14T16:16:12.791693+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 2500, "reconstruction_ce": 4.099174499511719, "accuracy": 0.4873046875}
+{"utc": "2026-12-14T16:16:16.989220+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 2750, "reconstruction_ce": 4.0868964195251465, "accuracy": 0.4873046875}
+{"utc": "2026-12-14T16:16:21.184935+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 3000, "reconstruction_ce": 3.7907538414001465, "accuracy": 0.494140625}
+{"utc": "2026-12-14T16:16:25.406013+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 3250, "reconstruction_ce": 3.883810520172119, "accuracy": 0.4853515625}
+{"utc": "2026-12-14T16:16:29.626111+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 3500, "reconstruction_ce": 3.4469456672668457, "accuracy": 0.5380859375}
+{"utc": "2026-12-14T16:16:33.833447+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 3750, "reconstruction_ce": 3.297952651977539, "accuracy": 0.5458984375}
+{"utc": "2026-12-14T16:16:38.048318+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 4000, "reconstruction_ce": 3.1225414276123047, "accuracy": 0.5771484375}
+{"utc": "2026-12-14T16:16:42.261391+00:00", "event": "progress", "name": "MS-1", "epoch": 2, "step": 4250, "reconstruction_ce": 3.2343592643737793, "accuracy": 0.541015625}
+{"utc": "2026-12-14T16:17:22.564508+00:00", "event": "epoch_completed", "name": "MS-1", "epoch": 2, "validation_ce": 3.461486203488814, "validation_accuracy": 0.5134703862104717, "active_codes": [36, 103, 133, 204], "seconds": 152.7166101000039}
+{"utc": "2026-12-14T16:17:23.018297+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 4500, "reconstruction_ce": 3.111804485321045, "accuracy": 0.548828125}
+{"utc": "2026-12-14T16:17:27.235978+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 4750, "reconstruction_ce": 3.433262825012207, "accuracy": 0.49609375}
+{"utc": "2026-12-14T16:17:31.423088+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 5000, "reconstruction_ce": 3.488456964492798, "accuracy": 0.49609375}
+{"utc": "2026-12-14T16:17:35.614816+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 5250, "reconstruction_ce": 3.147895574569702, "accuracy": 0.5166015625}
+{"utc": "2026-12-14T16:17:39.795432+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 5500, "reconstruction_ce": 3.177212953567505, "accuracy": 0.5380859375}
+{"utc": "2026-12-14T16:17:43.999614+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 5750, "reconstruction_ce": 3.331399440765381, "accuracy": 0.5166015625}
+{"utc": "2026-12-14T16:17:48.224578+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 6000, "reconstruction_ce": 2.9690353870391846, "accuracy": 0.5498046875}
+{"utc": "2026-12-14T16:17:52.409921+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 6250, "reconstruction_ce": 3.1428894996643066, "accuracy": 0.53515625}
+{"utc": "2026-12-14T16:17:56.615425+00:00", "event": "progress", "name": "MS-1", "epoch": 3, "step": 6500, "reconstruction_ce": 2.881497621536255, "accuracy": 0.544921875}
+{"utc": "2026-12-14T16:18:36.673053+00:00", "event": "epoch_completed", "name": "MS-1", "epoch": 3, "validation_ce": 3.031942353463655, "validation_accuracy": 0.5367539852255054, "active_codes": [36, 86, 139, 202], "seconds": 226.82627039999352}
+{"utc": "2026-12-14T16:18:36.725268+00:00", "event": "arm_completed", "name": "MS-1", "seconds": 226.82719159999397}
+{"utc": "2026-12-14T16:18:37.086931+00:00", "event": "arm_started", "name": "MS-2", "config": {"name": "MS-2", "family": "ms", "scales": [16, 32, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:18:41.011923+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 250, "reconstruction_ce": 6.7307820320129395, "accuracy": 0.244140625}
+{"utc": "2026-12-14T16:18:44.909462+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 500, "reconstruction_ce": 5.890681743621826, "accuracy": 0.2978515625}
+{"utc": "2026-12-14T16:18:48.784527+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 750, "reconstruction_ce": 5.259589195251465, "accuracy": 0.390625}
+{"utc": "2026-12-14T16:18:52.672238+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 1000, "reconstruction_ce": 5.154512405395508, "accuracy": 0.404296875}
+{"utc": "2026-12-14T16:18:56.560809+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 1250, "reconstruction_ce": 4.929622173309326, "accuracy": 0.4033203125}
+{"utc": "2026-12-14T16:19:00.440909+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 1500, "reconstruction_ce": 5.084003448486328, "accuracy": 0.390625}
+{"utc": "2026-12-14T16:19:04.353437+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 1750, "reconstruction_ce": 4.358188629150391, "accuracy": 0.4453125}
+{"utc": "2026-12-14T16:19:08.314393+00:00", "event": "progress", "name": "MS-2", "epoch": 1, "step": 2000, "reconstruction_ce": 4.55961275100708, "accuracy": 0.404296875}
+{"utc": "2026-12-14T16:19:43.238701+00:00", "event": "epoch_completed", "name": "MS-2", "epoch": 1, "validation_ce": 4.413542960578757, "validation_accuracy": 0.4282740409538621, "active_codes": [36, 65, 210], "seconds": 66.50941510000848}
+{"utc": "2026-12-14T16:19:43.439082+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 2250, "reconstruction_ce": 4.2397003173828125, "accuracy": 0.447265625}
+{"utc": "2026-12-14T16:19:47.340428+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 2500, "reconstruction_ce": 4.412668228149414, "accuracy": 0.4365234375}
+{"utc": "2026-12-14T16:19:51.240205+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 2750, "reconstruction_ce": 4.413192272186279, "accuracy": 0.455078125}
+{"utc": "2026-12-14T16:19:55.130432+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 3000, "reconstruction_ce": 4.175656318664551, "accuracy": 0.4453125}
+{"utc": "2026-12-14T16:19:59.011954+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 3250, "reconstruction_ce": 4.169919967651367, "accuracy": 0.458984375}
+{"utc": "2026-12-14T16:20:02.893818+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 3500, "reconstruction_ce": 3.8265867233276367, "accuracy": 0.4794921875}
+{"utc": "2026-12-14T16:20:06.799356+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 3750, "reconstruction_ce": 3.5932750701904297, "accuracy": 0.494140625}
+{"utc": "2026-12-14T16:20:10.834696+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 4000, "reconstruction_ce": 3.4334473609924316, "accuracy": 0.5205078125}
+{"utc": "2026-12-14T16:20:14.796448+00:00", "event": "progress", "name": "MS-2", "epoch": 2, "step": 4250, "reconstruction_ce": 3.574587345123291, "accuracy": 0.4873046875}
+{"utc": "2026-12-14T16:20:49.398040+00:00", "event": "epoch_completed", "name": "MS-2", "epoch": 2, "validation_ce": 3.8516341921824626, "validation_accuracy": 0.4640924701918092, "active_codes": [42, 83, 184], "seconds": 132.66964469998493}
+{"utc": "2026-12-14T16:20:49.825781+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 4500, "reconstruction_ce": 3.4929447174072266, "accuracy": 0.5078125}
+{"utc": "2026-12-14T16:20:53.747444+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 4750, "reconstruction_ce": 3.895641803741455, "accuracy": 0.451171875}
+{"utc": "2026-12-14T16:20:57.641609+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 5000, "reconstruction_ce": 3.8844258785247803, "accuracy": 0.453125}
+{"utc": "2026-12-14T16:21:01.565234+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 5250, "reconstruction_ce": 3.5218026638031006, "accuracy": 0.482421875}
+{"utc": "2026-12-14T16:21:05.515634+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 5500, "reconstruction_ce": 3.624032497406006, "accuracy": 0.4833984375}
+{"utc": "2026-12-14T16:21:09.402394+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 5750, "reconstruction_ce": 3.7700090408325195, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:21:13.283906+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 6000, "reconstruction_ce": 3.487429141998291, "accuracy": 0.4951171875}
+{"utc": "2026-12-14T16:21:17.165185+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 6250, "reconstruction_ce": 3.7064671516418457, "accuracy": 0.470703125}
+{"utc": "2026-12-14T16:21:21.049038+00:00", "event": "progress", "name": "MS-2", "epoch": 3, "step": 6500, "reconstruction_ce": 3.4685492515563965, "accuracy": 0.48828125}
+{"utc": "2026-12-14T16:21:56.017405+00:00", "event": "epoch_completed", "name": "MS-2", "epoch": 3, "validation_ce": 3.556272339734344, "validation_accuracy": 0.4795919193882841, "active_codes": [29, 75, 193], "seconds": 199.28805229999125}
+{"utc": "2026-12-14T16:21:56.053439+00:00", "event": "arm_completed", "name": "MS-2", "seconds": 199.28898320000735}
+{"utc": "2026-12-14T16:21:56.383997+00:00", "event": "arm_started", "name": "MS-3", "config": {"name": "MS-3", "family": "ms", "scales": [8, 16, 32, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:22:00.670854+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 250, "reconstruction_ce": 6.819064140319824, "accuracy": 0.2958984375}
+{"utc": "2026-12-14T16:22:04.856823+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 500, "reconstruction_ce": 6.0163893699646, "accuracy": 0.3505859375}
+{"utc": "2026-12-14T16:22:09.062850+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 750, "reconstruction_ce": 5.1570000648498535, "accuracy": 0.43359375}
+{"utc": "2026-12-14T16:22:13.240944+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 1000, "reconstruction_ce": 5.176836013793945, "accuracy": 0.431640625}
+{"utc": "2026-12-14T16:22:17.518871+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 1250, "reconstruction_ce": 4.978950023651123, "accuracy": 0.4443359375}
+{"utc": "2026-12-14T16:22:21.714512+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 1500, "reconstruction_ce": 5.194456577301025, "accuracy": 0.421875}
+{"utc": "2026-12-14T16:22:25.889238+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 1750, "reconstruction_ce": 4.401054382324219, "accuracy": 0.478515625}
+{"utc": "2026-12-14T16:22:30.073294+00:00", "event": "progress", "name": "MS-3", "epoch": 1, "step": 2000, "reconstruction_ce": 4.448770046234131, "accuracy": 0.45703125}
+{"utc": "2026-12-14T16:23:10.318539+00:00", "event": "epoch_completed", "name": "MS-3", "epoch": 1, "validation_ce": 4.4678439975341036, "validation_accuracy": 0.46110760108864696, "active_codes": [5, 32, 96, 206], "seconds": 74.26141330000246}
+{"utc": "2026-12-14T16:23:10.552729+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 2250, "reconstruction_ce": 4.239407539367676, "accuracy": 0.49609375}
+{"utc": "2026-12-14T16:23:14.760219+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 2500, "reconstruction_ce": 4.469242095947266, "accuracy": 0.4658203125}
+{"utc": "2026-12-14T16:23:18.974402+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 2750, "reconstruction_ce": 4.406846523284912, "accuracy": 0.4765625}
+{"utc": "2026-12-14T16:23:23.159140+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 3000, "reconstruction_ce": 4.109723091125488, "accuracy": 0.478515625}
+{"utc": "2026-12-14T16:23:27.381495+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 3250, "reconstruction_ce": 4.134638786315918, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:23:31.571780+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 3500, "reconstruction_ce": 3.7255077362060547, "accuracy": 0.5087890625}
+{"utc": "2026-12-14T16:23:35.750418+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 3750, "reconstruction_ce": 3.644911766052246, "accuracy": 0.5166015625}
+{"utc": "2026-12-14T16:23:39.924685+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 4000, "reconstruction_ce": 3.39532732963562, "accuracy": 0.55859375}
+{"utc": "2026-12-14T16:23:44.106960+00:00", "event": "progress", "name": "MS-3", "epoch": 2, "step": 4250, "reconstruction_ce": 3.5807902812957764, "accuracy": 0.5087890625}
+{"utc": "2026-12-14T16:24:24.097530+00:00", "event": "epoch_completed", "name": "MS-3", "epoch": 2, "validation_ce": 3.8430142820406727, "validation_accuracy": 0.4841522485743909, "active_codes": [19, 21, 83, 193], "seconds": 148.04069759999402}
+{"utc": "2026-12-14T16:24:24.543019+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 4500, "reconstruction_ce": 3.384549617767334, "accuracy": 0.5322265625}
+{"utc": "2026-12-14T16:24:28.778052+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 4750, "reconstruction_ce": 3.88456392288208, "accuracy": 0.478515625}
+{"utc": "2026-12-14T16:24:32.965965+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 5000, "reconstruction_ce": 3.8331832885742188, "accuracy": 0.4853515625}
+{"utc": "2026-12-14T16:24:37.159402+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 5250, "reconstruction_ce": 3.5126168727874756, "accuracy": 0.5029296875}
+{"utc": "2026-12-14T16:24:41.352743+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 5500, "reconstruction_ce": 3.5880625247955322, "accuracy": 0.509765625}
+{"utc": "2026-12-14T16:24:45.539389+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 5750, "reconstruction_ce": 3.795808792114258, "accuracy": 0.490234375}
+{"utc": "2026-12-14T16:24:49.754295+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 6000, "reconstruction_ce": 3.399458885192871, "accuracy": 0.513671875}
+{"utc": "2026-12-14T16:24:53.953509+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 6250, "reconstruction_ce": 3.6539535522460938, "accuracy": 0.4931640625}
+{"utc": "2026-12-14T16:24:58.144102+00:00", "event": "progress", "name": "MS-3", "epoch": 3, "step": 6500, "reconstruction_ce": 3.326380491256714, "accuracy": 0.515625}
+{"utc": "2026-12-14T16:25:37.966129+00:00", "event": "epoch_completed", "name": "MS-3", "epoch": 3, "validation_ce": 3.493522953035425, "validation_accuracy": 0.4956664722654225, "active_codes": [10, 35, 76, 188], "seconds": 221.90891500000726}
+{"utc": "2026-12-14T16:25:38.005842+00:00", "event": "arm_completed", "name": "MS-3", "seconds": 221.90987590001896}
+{"utc": "2026-12-14T16:25:38.342052+00:00", "event": "arm_started", "name": "MS-4", "config": {"name": "MS-4", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:25:42.327230+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 250, "reconstruction_ce": 6.414332866668701, "accuracy": 0.2421875}
+{"utc": "2026-12-14T16:25:46.223916+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 500, "reconstruction_ce": 5.813572883605957, "accuracy": 0.3134765625}
+{"utc": "2026-12-14T16:25:50.131713+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 750, "reconstruction_ce": 4.952250957489014, "accuracy": 0.4140625}
+{"utc": "2026-12-14T16:25:54.029042+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 1000, "reconstruction_ce": 4.995813846588135, "accuracy": 0.4091796875}
+{"utc": "2026-12-14T16:25:57.913772+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 1250, "reconstruction_ce": 4.728638648986816, "accuracy": 0.4296875}
+{"utc": "2026-12-14T16:26:01.809214+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 1500, "reconstruction_ce": 4.844104290008545, "accuracy": 0.408203125}
+{"utc": "2026-12-14T16:26:05.721299+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 1750, "reconstruction_ce": 4.104410171508789, "accuracy": 0.474609375}
+{"utc": "2026-12-14T16:26:09.744358+00:00", "event": "progress", "name": "MS-4", "epoch": 1, "step": 2000, "reconstruction_ce": 4.212719440460205, "accuracy": 0.4501953125}
+{"utc": "2026-12-14T16:26:44.729841+00:00", "event": "epoch_completed", "name": "MS-4", "epoch": 1, "validation_ce": 4.132977270103601, "validation_accuracy": 0.453149300155521, "active_codes": [20, 145, 183], "seconds": 66.72006920000422}
+{"utc": "2026-12-14T16:26:44.939609+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 2250, "reconstruction_ce": 3.983532667160034, "accuracy": 0.4775390625}
+{"utc": "2026-12-14T16:26:48.869968+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 2500, "reconstruction_ce": 4.170897483825684, "accuracy": 0.4423828125}
+{"utc": "2026-12-14T16:26:52.795782+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 2750, "reconstruction_ce": 4.041797637939453, "accuracy": 0.47265625}
+{"utc": "2026-12-14T16:26:56.692001+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 3000, "reconstruction_ce": 3.8415582180023193, "accuracy": 0.458984375}
+{"utc": "2026-12-14T16:27:00.663239+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 3250, "reconstruction_ce": 3.8148295879364014, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:27:04.566388+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 3500, "reconstruction_ce": 3.5344858169555664, "accuracy": 0.4951171875}
+{"utc": "2026-12-14T16:27:08.476876+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 3750, "reconstruction_ce": 3.363177537918091, "accuracy": 0.5126953125}
+{"utc": "2026-12-14T16:27:12.384290+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 4000, "reconstruction_ce": 3.1859097480773926, "accuracy": 0.546875}
+{"utc": "2026-12-14T16:27:16.285140+00:00", "event": "progress", "name": "MS-4", "epoch": 2, "step": 4250, "reconstruction_ce": 3.2983155250549316, "accuracy": 0.5078125}
+{"utc": "2026-12-14T16:27:51.043169+00:00", "event": "epoch_completed", "name": "MS-4", "epoch": 2, "validation_ce": 3.5373470502668494, "validation_accuracy": 0.487914722654225, "active_codes": [36, 118, 163], "seconds": 133.03378870000597}
+{"utc": "2026-12-14T16:27:51.459935+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 4500, "reconstruction_ce": 3.1782641410827637, "accuracy": 0.5341796875}
+{"utc": "2026-12-14T16:27:55.395127+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 4750, "reconstruction_ce": 3.5798091888427734, "accuracy": 0.4853515625}
+{"utc": "2026-12-14T16:27:59.288216+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 5000, "reconstruction_ce": 3.49570369720459, "accuracy": 0.4853515625}
+{"utc": "2026-12-14T16:28:03.187974+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 5250, "reconstruction_ce": 3.2842226028442383, "accuracy": 0.51171875}
+{"utc": "2026-12-14T16:28:07.081912+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 5500, "reconstruction_ce": 3.1879987716674805, "accuracy": 0.5283203125}
+{"utc": "2026-12-14T16:28:10.985242+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 5750, "reconstruction_ce": 3.4864397048950195, "accuracy": 0.484375}
+{"utc": "2026-12-14T16:28:14.885009+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 6000, "reconstruction_ce": 3.140387773513794, "accuracy": 0.533203125}
+{"utc": "2026-12-14T16:28:18.784244+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 6250, "reconstruction_ce": 3.362328290939331, "accuracy": 0.4951171875}
+{"utc": "2026-12-14T16:28:22.695948+00:00", "event": "progress", "name": "MS-4", "epoch": 3, "step": 6500, "reconstruction_ce": 3.1371564865112305, "accuracy": 0.5068359375}
+{"utc": "2026-12-14T16:28:57.145582+00:00", "event": "epoch_completed", "name": "MS-4", "epoch": 3, "validation_ce": 3.243900698908504, "validation_accuracy": 0.5033169712286159, "active_codes": [38, 122, 166], "seconds": 199.13624459999846}
+{"utc": "2026-12-14T16:28:57.183020+00:00", "event": "arm_completed", "name": "MS-4", "seconds": 199.13718009999138}
+{"utc": "2026-12-14T16:28:57.506713+00:00", "event": "arm_started", "name": "MS-5", "config": {"name": "MS-5", "family": "ms", "scales": [8, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:29:01.129749+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 250, "reconstruction_ce": 6.728835105895996, "accuracy": 0.2158203125}
+{"utc": "2026-12-14T16:29:04.690357+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 500, "reconstruction_ce": 6.0261335372924805, "accuracy": 0.251953125}
+{"utc": "2026-12-14T16:29:08.238024+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 750, "reconstruction_ce": 5.378952980041504, "accuracy": 0.3076171875}
+{"utc": "2026-12-14T16:29:11.834359+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 1000, "reconstruction_ce": 5.457509994506836, "accuracy": 0.32421875}
+{"utc": "2026-12-14T16:29:15.418584+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 1250, "reconstruction_ce": 5.2046403884887695, "accuracy": 0.3447265625}
+{"utc": "2026-12-14T16:29:18.984174+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 1500, "reconstruction_ce": 5.276514053344727, "accuracy": 0.333984375}
+{"utc": "2026-12-14T16:29:22.578062+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 1750, "reconstruction_ce": 4.513585090637207, "accuracy": 0.3955078125}
+{"utc": "2026-12-14T16:29:26.164814+00:00", "event": "progress", "name": "MS-5", "epoch": 1, "step": 2000, "reconstruction_ce": 4.502634525299072, "accuracy": 0.400390625}
+{"utc": "2026-12-14T16:29:55.740895+00:00", "event": "epoch_completed", "name": "MS-5", "epoch": 1, "validation_ce": 4.533399924520015, "validation_accuracy": 0.397680145152929, "active_codes": [24, 191], "seconds": 58.55526880000252}
+{"utc": "2026-12-14T16:29:55.930113+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 2250, "reconstruction_ce": 4.343036651611328, "accuracy": 0.439453125}
+{"utc": "2026-12-14T16:29:59.515334+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 2500, "reconstruction_ce": 4.557609558105469, "accuracy": 0.4140625}
+{"utc": "2026-12-14T16:30:03.067206+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 2750, "reconstruction_ce": 4.667069435119629, "accuracy": 0.3798828125}
+{"utc": "2026-12-14T16:30:06.649344+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 3000, "reconstruction_ce": 4.419319152832031, "accuracy": 0.39453125}
+{"utc": "2026-12-14T16:30:10.235278+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 3250, "reconstruction_ce": 4.403581142425537, "accuracy": 0.4111328125}
+{"utc": "2026-12-14T16:30:13.808102+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 3500, "reconstruction_ce": 4.029487609863281, "accuracy": 0.4404296875}
+{"utc": "2026-12-14T16:30:17.359425+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 3750, "reconstruction_ce": 4.106677532196045, "accuracy": 0.4560546875}
+{"utc": "2026-12-14T16:30:20.879165+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 4000, "reconstruction_ce": 3.8487906455993652, "accuracy": 0.486328125}
+{"utc": "2026-12-14T16:30:24.450667+00:00", "event": "progress", "name": "MS-5", "epoch": 2, "step": 4250, "reconstruction_ce": 4.120785236358643, "accuracy": 0.439453125}
+{"utc": "2026-12-14T16:30:53.778296+00:00", "event": "epoch_completed", "name": "MS-5", "epoch": 2, "validation_ce": 4.312590443327861, "validation_accuracy": 0.42847249222395023, "active_codes": [9, 182], "seconds": 116.59180269998615}
+{"utc": "2026-12-14T16:30:54.173015+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 4500, "reconstruction_ce": 3.915731191635132, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:30:57.738840+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 4750, "reconstruction_ce": 4.351396083831787, "accuracy": 0.4404296875}
+{"utc": "2026-12-14T16:31:01.304282+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 5000, "reconstruction_ce": 4.364156246185303, "accuracy": 0.443359375}
+{"utc": "2026-12-14T16:31:04.868460+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 5250, "reconstruction_ce": 4.024859428405762, "accuracy": 0.4482421875}
+{"utc": "2026-12-14T16:31:08.432180+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 5500, "reconstruction_ce": 4.113112449645996, "accuracy": 0.443359375}
+{"utc": "2026-12-14T16:31:12.010425+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 5750, "reconstruction_ce": 4.223574161529541, "accuracy": 0.4443359375}
+{"utc": "2026-12-14T16:31:15.591709+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 6000, "reconstruction_ce": 3.92649507522583, "accuracy": 0.462890625}
+{"utc": "2026-12-14T16:31:19.174406+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 6250, "reconstruction_ce": 4.2653961181640625, "accuracy": 0.41796875}
+{"utc": "2026-12-14T16:31:22.732493+00:00", "event": "progress", "name": "MS-5", "epoch": 3, "step": 6500, "reconstruction_ce": 4.001411437988281, "accuracy": 0.4375}
+{"utc": "2026-12-14T16:31:51.673474+00:00", "event": "epoch_completed", "name": "MS-5", "epoch": 3, "validation_ce": 4.0918187378230275, "validation_accuracy": 0.43600959046137894, "active_codes": [10, 182], "seconds": 174.48743179999292}
+{"utc": "2026-12-14T16:31:51.708051+00:00", "event": "arm_completed", "name": "MS-5", "seconds": 174.48829499998828}
+{"utc": "2026-12-14T16:31:51.709057+00:00", "event": "batch_finished", "failures": []}
+{"utc": "2026-12-14T16:31:58.385444+00:00", "event": "ablation_reference_selected", "reference": "MS-4", "rule": "Minimum validation CE among the four primary MS points below 15 nominal bits/token", "rationale": "Prioritize rate-distortion behavior below fixed-width BPE IDs, not maximum raw accuracy.", "validation_ce": 3.243900698908504, "test_opened": false}
+{"utc": "2026-12-14T16:32:14.474286+00:00", "event": "arm_started", "name": "MS-4-mean", "config": {"name": "MS-4-mean", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.25, "weighting": "mean", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:32:18.485525+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 250, "reconstruction_ce": 6.424922943115234, "accuracy": 0.2412109375}
+{"utc": "2026-12-14T16:32:22.429609+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 500, "reconstruction_ce": 5.796136856079102, "accuracy": 0.3154296875}
+{"utc": "2026-12-14T16:32:26.343687+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 750, "reconstruction_ce": 4.923969268798828, "accuracy": 0.42578125}
+{"utc": "2026-12-14T16:32:30.330711+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 1000, "reconstruction_ce": 4.976012706756592, "accuracy": 0.41796875}
+{"utc": "2026-12-14T16:32:34.370394+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 1250, "reconstruction_ce": 4.689396381378174, "accuracy": 0.4462890625}
+{"utc": "2026-12-14T16:32:38.205228+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 1500, "reconstruction_ce": 4.832327842712402, "accuracy": 0.421875}
+{"utc": "2026-12-14T16:32:42.095803+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 1750, "reconstruction_ce": 4.074423313140869, "accuracy": 0.4794921875}
+{"utc": "2026-12-14T16:32:45.920528+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 1, "step": 2000, "reconstruction_ce": 4.178143501281738, "accuracy": 0.4560546875}
+{"utc": "2026-12-14T16:33:19.525843+00:00", "event": "epoch_completed", "name": "MS-4-mean", "epoch": 1, "validation_ce": 4.145718281969868, "validation_accuracy": 0.45851963452566097, "active_codes": [34, 153, 202], "seconds": 68.45484679998481}
+{"utc": "2026-12-14T16:33:19.729063+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 2250, "reconstruction_ce": 3.975864887237549, "accuracy": 0.4912109375}
+{"utc": "2026-12-14T16:33:23.568482+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 2500, "reconstruction_ce": 4.148362159729004, "accuracy": 0.4677734375}
+{"utc": "2026-12-14T16:33:27.405959+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 2750, "reconstruction_ce": 4.107925891876221, "accuracy": 0.4765625}
+{"utc": "2026-12-14T16:33:31.261609+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 3000, "reconstruction_ce": 3.8883676528930664, "accuracy": 0.470703125}
+{"utc": "2026-12-14T16:33:35.067896+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 3250, "reconstruction_ce": 3.8808608055114746, "accuracy": 0.490234375}
+{"utc": "2026-12-14T16:33:38.900953+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 3500, "reconstruction_ce": 3.5677943229675293, "accuracy": 0.5068359375}
+{"utc": "2026-12-14T16:33:42.731473+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 3750, "reconstruction_ce": 3.3925604820251465, "accuracy": 0.505859375}
+{"utc": "2026-12-14T16:33:46.553673+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 4000, "reconstruction_ce": 3.1903584003448486, "accuracy": 0.5400390625}
+{"utc": "2026-12-14T16:33:50.347802+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 2, "step": 4250, "reconstruction_ce": 3.300478458404541, "accuracy": 0.509765625}
+{"utc": "2026-12-14T16:34:24.631746+00:00", "event": "epoch_completed", "name": "MS-4-mean", "epoch": 2, "validation_ce": 3.534747128044156, "validation_accuracy": 0.49131674442716433, "active_codes": [28, 112, 166], "seconds": 133.56039229998714}
+{"utc": "2026-12-14T16:34:25.094112+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 4500, "reconstruction_ce": 3.2019636631011963, "accuracy": 0.5341796875}
+{"utc": "2026-12-14T16:34:29.420699+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 4750, "reconstruction_ce": 3.6139931678771973, "accuracy": 0.4833984375}
+{"utc": "2026-12-14T16:34:33.895478+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 5000, "reconstruction_ce": 3.5041093826293945, "accuracy": 0.4912109375}
+{"utc": "2026-12-14T16:34:38.482619+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 5250, "reconstruction_ce": 3.1942789554595947, "accuracy": 0.5078125}
+{"utc": "2026-12-14T16:34:42.689663+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 5500, "reconstruction_ce": 3.2448718547821045, "accuracy": 0.5205078125}
+{"utc": "2026-12-14T16:34:46.763033+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 5750, "reconstruction_ce": 3.464237689971924, "accuracy": 0.4853515625}
+{"utc": "2026-12-14T16:34:50.825880+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 6000, "reconstruction_ce": 3.098951816558838, "accuracy": 0.5341796875}
+{"utc": "2026-12-14T16:34:54.895497+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 6250, "reconstruction_ce": 3.3526368141174316, "accuracy": 0.4970703125}
+{"utc": "2026-12-14T16:34:59.072887+00:00", "event": "progress", "name": "MS-4-mean", "epoch": 3, "step": 6500, "reconstruction_ce": 3.0479164123535156, "accuracy": 0.5185546875}
+{"utc": "2026-12-14T16:35:32.492328+00:00", "event": "epoch_completed", "name": "MS-4-mean", "epoch": 3, "validation_ce": 3.2075739084840005, "validation_accuracy": 0.5059211378952825, "active_codes": [41, 130, 171], "seconds": 201.42228109997814}
+{"utc": "2026-12-14T16:35:32.544297+00:00", "event": "arm_completed", "name": "MS-4-mean", "seconds": 201.423263100005}
+{"utc": "2026-12-14T16:35:32.891837+00:00", "event": "arm_started", "name": "MS-4-positions", "config": {"name": "MS-4-positions", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.25, "weighting": "positions", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:35:37.161221+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 250, "reconstruction_ce": 6.418859958648682, "accuracy": 0.2421875}
+{"utc": "2026-12-14T16:35:41.276960+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 500, "reconstruction_ce": 5.836907863616943, "accuracy": 0.318359375}
+{"utc": "2026-12-14T16:35:45.465749+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 750, "reconstruction_ce": 4.936195373535156, "accuracy": 0.4248046875}
+{"utc": "2026-12-14T16:35:49.592648+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 1000, "reconstruction_ce": 4.967283248901367, "accuracy": 0.4208984375}
+{"utc": "2026-12-14T16:35:53.729539+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 1250, "reconstruction_ce": 4.714264392852783, "accuracy": 0.4404296875}
+{"utc": "2026-12-14T16:35:57.888900+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 1500, "reconstruction_ce": 4.848416328430176, "accuracy": 0.416015625}
+{"utc": "2026-12-14T16:36:01.999217+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 1750, "reconstruction_ce": 4.109530448913574, "accuracy": 0.46875}
+{"utc": "2026-12-14T16:36:06.169770+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 1, "step": 2000, "reconstruction_ce": 4.228082180023193, "accuracy": 0.4443359375}
+{"utc": "2026-12-14T16:36:42.347525+00:00", "event": "epoch_completed", "name": "MS-4-positions", "epoch": 1, "validation_ce": 4.193703397065633, "validation_accuracy": 0.4476858151892172, "active_codes": [27, 153, 203], "seconds": 69.79845669999486}
+{"utc": "2026-12-14T16:36:42.555608+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 2250, "reconstruction_ce": 4.007636070251465, "accuracy": 0.486328125}
+{"utc": "2026-12-14T16:36:46.699004+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 2500, "reconstruction_ce": 4.207802772521973, "accuracy": 0.443359375}
+{"utc": "2026-12-14T16:36:50.819211+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 2750, "reconstruction_ce": 4.166177272796631, "accuracy": 0.4697265625}
+{"utc": "2026-12-14T16:36:54.926070+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 3000, "reconstruction_ce": 3.939948558807373, "accuracy": 0.45703125}
+{"utc": "2026-12-14T16:36:59.036184+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 3250, "reconstruction_ce": 3.9176173210144043, "accuracy": 0.4677734375}
+{"utc": "2026-12-14T16:37:03.151594+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 3500, "reconstruction_ce": 3.5690836906433105, "accuracy": 0.5029296875}
+{"utc": "2026-12-14T16:37:07.275523+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 3750, "reconstruction_ce": 3.4068987369537354, "accuracy": 0.5166015625}
+{"utc": "2026-12-14T16:37:11.400992+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 4000, "reconstruction_ce": 3.184915542602539, "accuracy": 0.5478515625}
+{"utc": "2026-12-14T16:37:15.521673+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 2, "step": 4250, "reconstruction_ce": 3.378800392150879, "accuracy": 0.49609375}
+{"utc": "2026-12-14T16:37:51.354322+00:00", "event": "epoch_completed", "name": "MS-4-positions", "epoch": 2, "validation_ce": 3.577951770424534, "validation_accuracy": 0.48256058838776567, "active_codes": [37, 113, 157], "seconds": 138.80536450000363}
+{"utc": "2026-12-14T16:37:51.789360+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 4500, "reconstruction_ce": 3.240161418914795, "accuracy": 0.517578125}
+{"utc": "2026-12-14T16:37:55.924071+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 4750, "reconstruction_ce": 3.631084442138672, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:38:00.028012+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 5000, "reconstruction_ce": 3.5108938217163086, "accuracy": 0.484375}
+{"utc": "2026-12-14T16:38:04.149256+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 5250, "reconstruction_ce": 3.290363311767578, "accuracy": 0.5068359375}
+{"utc": "2026-12-14T16:38:08.277598+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 5500, "reconstruction_ce": 3.273256301879883, "accuracy": 0.5126953125}
+{"utc": "2026-12-14T16:38:12.436938+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 5750, "reconstruction_ce": 3.4929473400115967, "accuracy": 0.4814453125}
+{"utc": "2026-12-14T16:38:16.604800+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 6000, "reconstruction_ce": 3.1090307235717773, "accuracy": 0.5205078125}
+{"utc": "2026-12-14T16:38:20.689940+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 6250, "reconstruction_ce": 3.309094190597534, "accuracy": 0.50390625}
+{"utc": "2026-12-14T16:38:24.890833+00:00", "event": "progress", "name": "MS-4-positions", "epoch": 3, "step": 6500, "reconstruction_ce": 3.09688663482666, "accuracy": 0.513671875}
+{"utc": "2026-12-14T16:39:00.274459+00:00", "event": "epoch_completed", "name": "MS-4-positions", "epoch": 3, "validation_ce": 3.2303062444403112, "validation_accuracy": 0.4993924961119751, "active_codes": [26, 111, 158], "seconds": 207.7260457999946}
+{"utc": "2026-12-14T16:39:00.313209+00:00", "event": "arm_completed", "name": "MS-4-positions", "seconds": 207.72693210002035}
+{"utc": "2026-12-14T16:39:00.635461+00:00", "event": "arm_started", "name": "MS-4-beta-0.1", "config": {"name": "MS-4-beta-0.1", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.1, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:39:04.776505+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 250, "reconstruction_ce": 6.419772148132324, "accuracy": 0.2412109375}
+{"utc": "2026-12-14T16:39:08.885257+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 500, "reconstruction_ce": 5.7860107421875, "accuracy": 0.3134765625}
+{"utc": "2026-12-14T16:39:12.982657+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 750, "reconstruction_ce": 4.919177532196045, "accuracy": 0.4228515625}
+{"utc": "2026-12-14T16:39:17.114592+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 1000, "reconstruction_ce": 4.971223831176758, "accuracy": 0.42578125}
+{"utc": "2026-12-14T16:39:21.236515+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 1250, "reconstruction_ce": 4.6993255615234375, "accuracy": 0.44140625}
+{"utc": "2026-12-14T16:39:25.365392+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 1500, "reconstruction_ce": 4.822503089904785, "accuracy": 0.4189453125}
+{"utc": "2026-12-14T16:39:29.433903+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 1750, "reconstruction_ce": 4.062666893005371, "accuracy": 0.4794921875}
+{"utc": "2026-12-14T16:39:33.425856+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 1, "step": 2000, "reconstruction_ce": 4.1367292404174805, "accuracy": 0.455078125}
+{"utc": "2026-12-14T16:40:08.938633+00:00", "event": "epoch_completed", "name": "MS-4-beta-0.1", "epoch": 1, "validation_ce": 4.103031367820554, "validation_accuracy": 0.4597022420943494, "active_codes": [35, 159, 191], "seconds": 68.62239159998717}
+{"utc": "2026-12-14T16:40:09.144420+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 2250, "reconstruction_ce": 3.9302408695220947, "accuracy": 0.4970703125}
+{"utc": "2026-12-14T16:40:13.115493+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 2500, "reconstruction_ce": 4.106199264526367, "accuracy": 0.4560546875}
+{"utc": "2026-12-14T16:40:17.021154+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 2750, "reconstruction_ce": 4.077114105224609, "accuracy": 0.47265625}
+{"utc": "2026-12-14T16:40:21.229620+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 3000, "reconstruction_ce": 3.8140110969543457, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:40:25.465371+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 3250, "reconstruction_ce": 3.855825185775757, "accuracy": 0.4716796875}
+{"utc": "2026-12-14T16:40:29.539597+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 3500, "reconstruction_ce": 3.5169315338134766, "accuracy": 0.505859375}
+{"utc": "2026-12-14T16:40:33.598540+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 3750, "reconstruction_ce": 3.3731088638305664, "accuracy": 0.513671875}
+{"utc": "2026-12-14T16:40:37.677625+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 4000, "reconstruction_ce": 3.1644880771636963, "accuracy": 0.5390625}
+{"utc": "2026-12-14T16:40:41.937727+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 2, "step": 4250, "reconstruction_ce": 3.246002197265625, "accuracy": 0.515625}
+{"utc": "2026-12-14T16:41:19.026542+00:00", "event": "epoch_completed", "name": "MS-4-beta-0.1", "epoch": 2, "validation_ce": 3.5197644503145034, "validation_accuracy": 0.4913774948159668, "active_codes": [31, 99, 159], "seconds": 138.7102995000023}
+{"utc": "2026-12-14T16:41:19.474593+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 4500, "reconstruction_ce": 3.144334316253662, "accuracy": 0.5361328125}
+{"utc": "2026-12-14T16:41:23.698865+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 4750, "reconstruction_ce": 3.5572309494018555, "accuracy": 0.484375}
+{"utc": "2026-12-14T16:41:27.761914+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 5000, "reconstruction_ce": 3.493577003479004, "accuracy": 0.490234375}
+{"utc": "2026-12-14T16:41:31.826596+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 5250, "reconstruction_ce": 3.1952898502349854, "accuracy": 0.51171875}
+{"utc": "2026-12-14T16:41:35.857485+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 5500, "reconstruction_ce": 3.185922622680664, "accuracy": 0.5244140625}
+{"utc": "2026-12-14T16:41:40.049937+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 5750, "reconstruction_ce": 3.4332222938537598, "accuracy": 0.4912109375}
+{"utc": "2026-12-14T16:41:44.278429+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 6000, "reconstruction_ce": 3.11293363571167, "accuracy": 0.53515625}
+{"utc": "2026-12-14T16:41:48.977941+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 6250, "reconstruction_ce": 3.355299949645996, "accuracy": 0.4892578125}
+{"utc": "2026-12-14T16:41:53.838210+00:00", "event": "progress", "name": "MS-4-beta-0.1", "epoch": 3, "step": 6500, "reconstruction_ce": 3.030825138092041, "accuracy": 0.5234375}
+{"utc": "2026-12-14T16:42:34.142523+00:00", "event": "epoch_completed", "name": "MS-4-beta-0.1", "epoch": 3, "validation_ce": 3.1918701021828264, "validation_accuracy": 0.5088007063245205, "active_codes": [37, 115, 157], "seconds": 213.82581489998847}
+{"utc": "2026-12-14T16:42:34.187219+00:00", "event": "arm_completed", "name": "MS-4-beta-0.1", "seconds": 213.82684759999393}
+{"utc": "2026-12-14T16:42:34.536308+00:00", "event": "arm_started", "name": "MS-4-beta-0.5", "config": {"name": "MS-4-beta-0.5", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.5, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:42:39.294939+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 250, "reconstruction_ce": 6.413797378540039, "accuracy": 0.296875}
+{"utc": "2026-12-14T16:42:44.428991+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 500, "reconstruction_ce": 5.729213237762451, "accuracy": 0.3349609375}
+{"utc": "2026-12-14T16:42:48.716772+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 750, "reconstruction_ce": 4.844093322753906, "accuracy": 0.435546875}
+{"utc": "2026-12-14T16:42:52.946167+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 1000, "reconstruction_ce": 4.922181606292725, "accuracy": 0.4287109375}
+{"utc": "2026-12-14T16:42:57.202416+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 1250, "reconstruction_ce": 4.6605224609375, "accuracy": 0.451171875}
+{"utc": "2026-12-14T16:43:01.418814+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 1500, "reconstruction_ce": 4.804757118225098, "accuracy": 0.427734375}
+{"utc": "2026-12-14T16:43:05.607247+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 1750, "reconstruction_ce": 4.07521915435791, "accuracy": 0.4658203125}
+{"utc": "2026-12-14T16:43:09.746339+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 1, "step": 2000, "reconstruction_ce": 4.13981819152832, "accuracy": 0.455078125}
+{"utc": "2026-12-14T16:43:59.277889+00:00", "event": "epoch_completed", "name": "MS-4-beta-0.5", "epoch": 1, "validation_ce": 4.140348998050482, "validation_accuracy": 0.4578635303265941, "active_codes": [20, 172, 182], "seconds": 85.0871252999932}
+{"utc": "2026-12-14T16:43:59.524608+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 2250, "reconstruction_ce": 3.9740285873413086, "accuracy": 0.486328125}
+{"utc": "2026-12-14T16:44:04.418411+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 2500, "reconstruction_ce": 4.211796760559082, "accuracy": 0.4501953125}
+{"utc": "2026-12-14T16:44:09.286857+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 2750, "reconstruction_ce": 4.145191669464111, "accuracy": 0.474609375}
+{"utc": "2026-12-14T16:44:13.908916+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 3000, "reconstruction_ce": 3.89457631111145, "accuracy": 0.4716796875}
+{"utc": "2026-12-14T16:44:18.540080+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 3250, "reconstruction_ce": 3.9284801483154297, "accuracy": 0.474609375}
+{"utc": "2026-12-14T16:44:23.133903+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 3500, "reconstruction_ce": 3.600295066833496, "accuracy": 0.498046875}
+{"utc": "2026-12-14T16:44:27.693485+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 3750, "reconstruction_ce": 3.4505438804626465, "accuracy": 0.5146484375}
+{"utc": "2026-12-14T16:44:32.326271+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 4000, "reconstruction_ce": 3.290654182434082, "accuracy": 0.5517578125}
+{"utc": "2026-12-14T16:44:36.963784+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 2, "step": 4250, "reconstruction_ce": 3.397575855255127, "accuracy": 0.5126953125}
+{"utc": "2026-12-14T16:45:13.149028+00:00", "event": "epoch_completed", "name": "MS-4-beta-0.5", "epoch": 2, "validation_ce": 3.6666468414634914, "validation_accuracy": 0.4862866122343183, "active_codes": [34, 134, 176], "seconds": 158.95785310000065}
+{"utc": "2026-12-14T16:45:13.618308+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 4500, "reconstruction_ce": 3.3536341190338135, "accuracy": 0.5244140625}
+{"utc": "2026-12-14T16:45:18.229587+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 4750, "reconstruction_ce": 3.7537002563476562, "accuracy": 0.4775390625}
+{"utc": "2026-12-14T16:45:22.824217+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 5000, "reconstruction_ce": 3.7001826763153076, "accuracy": 0.48828125}
+{"utc": "2026-12-14T16:45:27.438125+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 5250, "reconstruction_ce": 3.349271774291992, "accuracy": 0.5029296875}
+{"utc": "2026-12-14T16:45:31.925816+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 5500, "reconstruction_ce": 3.332474946975708, "accuracy": 0.5244140625}
+{"utc": "2026-12-14T16:45:36.510803+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 5750, "reconstruction_ce": 3.6384284496307373, "accuracy": 0.486328125}
+{"utc": "2026-12-14T16:45:41.110009+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 6000, "reconstruction_ce": 3.216006278991699, "accuracy": 0.5234375}
+{"utc": "2026-12-14T16:45:45.751088+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 6250, "reconstruction_ce": 3.5032591819763184, "accuracy": 0.4970703125}
+{"utc": "2026-12-14T16:45:50.325099+00:00", "event": "progress", "name": "MS-4-beta-0.5", "epoch": 3, "step": 6500, "reconstruction_ce": 3.2099099159240723, "accuracy": 0.51171875}
+{"utc": "2026-12-14T16:46:25.711493+00:00", "event": "epoch_completed", "name": "MS-4-beta-0.5", "epoch": 3, "validation_ce": 3.374779647468223, "validation_accuracy": 0.5007047045101088, "active_codes": [38, 138, 167], "seconds": 231.5205932999961}
+{"utc": "2026-12-14T16:46:25.749534+00:00", "event": "arm_completed", "name": "MS-4-beta-0.5", "seconds": 231.52145709999604}
+{"utc": "2026-12-14T16:46:26.058558+00:00", "event": "arm_started", "name": "MS-4-beta-1.0", "config": {"name": "MS-4-beta-1.0", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 1.0, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:46:30.571643+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 250, "reconstruction_ce": 6.42919397354126, "accuracy": 0.251953125}
+{"utc": "2026-12-14T16:46:35.156114+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 500, "reconstruction_ce": 5.752352714538574, "accuracy": 0.3408203125}
+{"utc": "2026-12-14T16:46:39.746036+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 750, "reconstruction_ce": 4.931446075439453, "accuracy": 0.4306640625}
+{"utc": "2026-12-14T16:46:44.297299+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 1000, "reconstruction_ce": 4.928483009338379, "accuracy": 0.4375}
+{"utc": "2026-12-14T16:46:48.874880+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 1250, "reconstruction_ce": 4.816122055053711, "accuracy": 0.4599609375}
+{"utc": "2026-12-14T16:46:53.546166+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 1500, "reconstruction_ce": 4.946676254272461, "accuracy": 0.4345703125}
+{"utc": "2026-12-14T16:46:58.172752+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 1750, "reconstruction_ce": 4.15299129486084, "accuracy": 0.4931640625}
+{"utc": "2026-12-14T16:47:02.664262+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 1, "step": 2000, "reconstruction_ce": 4.199570655822754, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:47:38.174136+00:00", "event": "epoch_completed", "name": "MS-4-beta-1.0", "epoch": 1, "validation_ce": 4.2081529495937335, "validation_accuracy": 0.47288912649040954, "active_codes": [35, 158, 212], "seconds": 72.4209793000191}
+{"utc": "2026-12-14T16:47:38.398127+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 2250, "reconstruction_ce": 4.043239593505859, "accuracy": 0.5}
+{"utc": "2026-12-14T16:47:42.887883+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 2500, "reconstruction_ce": 4.24034309387207, "accuracy": 0.4755859375}
+{"utc": "2026-12-14T16:47:47.390689+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 2750, "reconstruction_ce": 4.21536922454834, "accuracy": 0.4892578125}
+{"utc": "2026-12-14T16:47:51.882853+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 3000, "reconstruction_ce": 3.9240641593933105, "accuracy": 0.494140625}
+{"utc": "2026-12-14T16:47:56.376398+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 3250, "reconstruction_ce": 3.9797756671905518, "accuracy": 0.482421875}
+{"utc": "2026-12-14T16:48:00.859321+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 3500, "reconstruction_ce": 3.685081958770752, "accuracy": 0.5029296875}
+{"utc": "2026-12-14T16:48:05.347510+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 3750, "reconstruction_ce": 3.5524888038635254, "accuracy": 0.5244140625}
+{"utc": "2026-12-14T16:48:09.784694+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 4000, "reconstruction_ce": 3.274606704711914, "accuracy": 0.5615234375}
+{"utc": "2026-12-14T16:48:14.264762+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 2, "step": 4250, "reconstruction_ce": 3.5139808654785156, "accuracy": 0.5234375}
+{"utc": "2026-12-14T16:48:49.556112+00:00", "event": "epoch_completed", "name": "MS-4-beta-1.0", "epoch": 2, "validation_ce": 3.7256383669691546, "validation_accuracy": 0.500781655002592, "active_codes": [27, 110, 188], "seconds": 143.8025581999973}
+{"utc": "2026-12-14T16:48:50.010467+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 4500, "reconstruction_ce": 3.388186454772949, "accuracy": 0.533203125}
+{"utc": "2026-12-14T16:48:54.526300+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 4750, "reconstruction_ce": 3.7750566005706787, "accuracy": 0.4853515625}
+{"utc": "2026-12-14T16:48:58.982155+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 5000, "reconstruction_ce": 3.8098630905151367, "accuracy": 0.490234375}
+{"utc": "2026-12-14T16:49:03.478296+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 5250, "reconstruction_ce": 3.430215358734131, "accuracy": 0.5185546875}
+{"utc": "2026-12-14T16:49:07.991027+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 5500, "reconstruction_ce": 3.4483885765075684, "accuracy": 0.5166015625}
+{"utc": "2026-12-14T16:49:12.456120+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 5750, "reconstruction_ce": 3.629300832748413, "accuracy": 0.5087890625}
+{"utc": "2026-12-14T16:49:17.001220+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 6000, "reconstruction_ce": 3.280024766921997, "accuracy": 0.5322265625}
+{"utc": "2026-12-14T16:49:21.475262+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 6250, "reconstruction_ce": 3.5588502883911133, "accuracy": 0.5107421875}
+{"utc": "2026-12-14T16:49:25.947068+00:00", "event": "progress", "name": "MS-4-beta-1.0", "epoch": 3, "step": 6500, "reconstruction_ce": 3.268132209777832, "accuracy": 0.515625}
+{"utc": "2026-12-14T16:50:01.162766+00:00", "event": "epoch_completed", "name": "MS-4-beta-1.0", "epoch": 3, "validation_ce": 3.4064239176398674, "validation_accuracy": 0.5116721747019181, "active_codes": [46, 123, 203], "seconds": 215.4100563999964}
+{"utc": "2026-12-14T16:50:01.202589+00:00", "event": "arm_completed", "name": "MS-4-beta-1.0", "seconds": 215.41092290001689}
+{"utc": "2026-12-14T16:50:01.492587+00:00", "event": "arm_started", "name": "MS-4-scaled_gaussian", "config": {"name": "MS-4-scaled_gaussian", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "scaled_gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:50:05.935991+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 250, "reconstruction_ce": 6.683907508850098, "accuracy": 0.17578125}
+{"utc": "2026-12-14T16:50:10.402667+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 500, "reconstruction_ce": 5.900593280792236, "accuracy": 0.2958984375}
+{"utc": "2026-12-14T16:50:14.893215+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 750, "reconstruction_ce": 4.964072227478027, "accuracy": 0.431640625}
+{"utc": "2026-12-14T16:50:19.313736+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 1000, "reconstruction_ce": 4.899199962615967, "accuracy": 0.4384765625}
+{"utc": "2026-12-14T16:50:24.045140+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 1250, "reconstruction_ce": 4.6858415603637695, "accuracy": 0.453125}
+{"utc": "2026-12-14T16:50:28.498535+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 1500, "reconstruction_ce": 4.867987632751465, "accuracy": 0.4287109375}
+{"utc": "2026-12-14T16:50:32.986802+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 1750, "reconstruction_ce": 4.068053245544434, "accuracy": 0.4765625}
+{"utc": "2026-12-14T16:50:37.456627+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 1, "step": 2000, "reconstruction_ce": 4.197893142700195, "accuracy": 0.4560546875}
+{"utc": "2026-12-14T16:51:12.886341+00:00", "event": "epoch_completed", "name": "MS-4-scaled_gaussian", "epoch": 1, "validation_ce": 4.151822446108235, "validation_accuracy": 0.4692846034214619, "active_codes": [46, 180, 252], "seconds": 71.68064619999495}
+{"utc": "2026-12-14T16:51:13.108849+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 2250, "reconstruction_ce": 3.9650399684906006, "accuracy": 0.5029296875}
+{"utc": "2026-12-14T16:51:17.503533+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 2500, "reconstruction_ce": 4.115813732147217, "accuracy": 0.470703125}
+{"utc": "2026-12-14T16:51:21.950887+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 2750, "reconstruction_ce": 4.141538619995117, "accuracy": 0.4912109375}
+{"utc": "2026-12-14T16:51:26.365800+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 3000, "reconstruction_ce": 3.8527419567108154, "accuracy": 0.48828125}
+{"utc": "2026-12-14T16:51:30.914700+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 3250, "reconstruction_ce": 3.901638984680176, "accuracy": 0.4755859375}
+{"utc": "2026-12-14T16:51:35.400277+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 3500, "reconstruction_ce": 3.5079431533813477, "accuracy": 0.5009765625}
+{"utc": "2026-12-14T16:51:39.849888+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 3750, "reconstruction_ce": 3.3240714073181152, "accuracy": 0.5419921875}
+{"utc": "2026-12-14T16:51:44.270397+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 4000, "reconstruction_ce": 3.2026166915893555, "accuracy": 0.5576171875}
+{"utc": "2026-12-14T16:51:48.730098+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 2, "step": 4250, "reconstruction_ce": 3.38777756690979, "accuracy": 0.5107421875}
+{"utc": "2026-12-14T16:52:23.920704+00:00", "event": "epoch_completed", "name": "MS-4-scaled_gaussian", "epoch": 2, "validation_ce": 3.5442298491919453, "validation_accuracy": 0.5028390681700363, "active_codes": [91, 149, 216], "seconds": 142.71561670000665}
+{"utc": "2026-12-14T16:52:24.389482+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 4500, "reconstruction_ce": 3.191063404083252, "accuracy": 0.5419921875}
+{"utc": "2026-12-14T16:52:28.844354+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 4750, "reconstruction_ce": 3.571763277053833, "accuracy": 0.4931640625}
+{"utc": "2026-12-14T16:52:33.326544+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 5000, "reconstruction_ce": 3.540100336074829, "accuracy": 0.4951171875}
+{"utc": "2026-12-14T16:52:37.811647+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 5250, "reconstruction_ce": 3.254331111907959, "accuracy": 0.5166015625}
+{"utc": "2026-12-14T16:52:42.265888+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 5500, "reconstruction_ce": 3.2579782009124756, "accuracy": 0.533203125}
+{"utc": "2026-12-14T16:52:46.762733+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 5750, "reconstruction_ce": 3.496295928955078, "accuracy": 0.4873046875}
+{"utc": "2026-12-14T16:52:51.258744+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 6000, "reconstruction_ce": 3.0457615852355957, "accuracy": 0.564453125}
+{"utc": "2026-12-14T16:52:55.769722+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 6250, "reconstruction_ce": 3.401413917541504, "accuracy": 0.5029296875}
+{"utc": "2026-12-14T16:53:00.335619+00:00", "event": "progress", "name": "MS-4-scaled_gaussian", "epoch": 3, "step": 6500, "reconstruction_ce": 3.026688575744629, "accuracy": 0.5234375}
+{"utc": "2026-12-14T16:53:36.048033+00:00", "event": "epoch_completed", "name": "MS-4-scaled_gaussian", "epoch": 3, "validation_ce": 3.1909404659963383, "validation_accuracy": 0.5175447122861586, "active_codes": [79, 130, 223], "seconds": 214.842470100004}
+{"utc": "2026-12-14T16:53:36.087912+00:00", "event": "arm_completed", "name": "MS-4-scaled_gaussian", "seconds": 214.84329829999479}
+{"utc": "2026-12-14T16:53:36.415622+00:00", "event": "arm_started", "name": "MS-4-sampled", "config": {"name": "MS-4-sampled", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "sampled", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:53:40.912909+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 250, "reconstruction_ce": 5.919905662536621, "accuracy": 0.3359375}
+{"utc": "2026-12-14T16:53:45.468562+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 500, "reconstruction_ce": 5.267056465148926, "accuracy": 0.4189453125}
+{"utc": "2026-12-14T16:53:50.086618+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 750, "reconstruction_ce": 4.73012113571167, "accuracy": 0.4384765625}
+{"utc": "2026-12-14T16:53:54.725538+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 1000, "reconstruction_ce": 4.759519577026367, "accuracy": 0.4443359375}
+{"utc": "2026-12-14T16:53:59.333485+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 1250, "reconstruction_ce": 4.653204917907715, "accuracy": 0.44921875}
+{"utc": "2026-12-14T16:54:03.857627+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 1500, "reconstruction_ce": 4.699448585510254, "accuracy": 0.421875}
+{"utc": "2026-12-14T16:54:08.363992+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 1750, "reconstruction_ce": 3.9887657165527344, "accuracy": 0.4814453125}
+{"utc": "2026-12-14T16:54:12.854745+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 1, "step": 2000, "reconstruction_ce": 4.025675296783447, "accuracy": 0.4453125}
+{"utc": "2026-12-14T16:54:48.306592+00:00", "event": "epoch_completed", "name": "MS-4-sampled", "epoch": 1, "validation_ce": 4.0164766628053785, "validation_accuracy": 0.46076334888543286, "active_codes": [63, 153, 225], "seconds": 72.21591929998249}
+{"utc": "2026-12-14T16:54:48.526067+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 2250, "reconstruction_ce": 3.8238391876220703, "accuracy": 0.49609375}
+{"utc": "2026-12-14T16:54:52.955812+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 2500, "reconstruction_ce": 3.9894628524780273, "accuracy": 0.4609375}
+{"utc": "2026-12-14T16:54:57.411485+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 2750, "reconstruction_ce": 4.038384914398193, "accuracy": 0.474609375}
+{"utc": "2026-12-14T16:55:01.820789+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 3000, "reconstruction_ce": 3.6998705863952637, "accuracy": 0.474609375}
+{"utc": "2026-12-14T16:55:06.364233+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 3250, "reconstruction_ce": 3.71054744720459, "accuracy": 0.458984375}
+{"utc": "2026-12-14T16:55:10.883600+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 3500, "reconstruction_ce": 3.351240873336792, "accuracy": 0.50390625}
+{"utc": "2026-12-14T16:55:15.312853+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 3750, "reconstruction_ce": 3.251091241836548, "accuracy": 0.5078125}
+{"utc": "2026-12-14T16:55:19.756588+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 4000, "reconstruction_ce": 3.144284725189209, "accuracy": 0.5439453125}
+{"utc": "2026-12-14T16:55:24.212040+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 2, "step": 4250, "reconstruction_ce": 3.235400676727295, "accuracy": 0.494140625}
+{"utc": "2026-12-14T16:55:59.591885+00:00", "event": "epoch_completed", "name": "MS-4-sampled", "epoch": 2, "validation_ce": 3.4343701536140028, "validation_accuracy": 0.48839262571280456, "active_codes": [39, 114, 209], "seconds": 143.50095169999986}
+{"utc": "2026-12-14T16:56:00.039537+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 4500, "reconstruction_ce": 3.0680081844329834, "accuracy": 0.5390625}
+{"utc": "2026-12-14T16:56:04.378840+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 4750, "reconstruction_ce": 3.4827404022216797, "accuracy": 0.4716796875}
+{"utc": "2026-12-14T16:56:08.747302+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 5000, "reconstruction_ce": 3.3995089530944824, "accuracy": 0.4921875}
+{"utc": "2026-12-14T16:56:13.227935+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 5250, "reconstruction_ce": 3.1998178958892822, "accuracy": 0.498046875}
+{"utc": "2026-12-14T16:56:17.707062+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 5500, "reconstruction_ce": 3.1504898071289062, "accuracy": 0.5244140625}
+{"utc": "2026-12-14T16:56:22.238894+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 5750, "reconstruction_ce": 3.3602676391601562, "accuracy": 0.4765625}
+{"utc": "2026-12-14T16:56:26.688074+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 6000, "reconstruction_ce": 2.995244026184082, "accuracy": 0.5302734375}
+{"utc": "2026-12-14T16:56:31.142581+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 6250, "reconstruction_ce": 3.205026388168335, "accuracy": 0.4990234375}
+{"utc": "2026-12-14T16:56:35.574788+00:00", "event": "progress", "name": "MS-4-sampled", "epoch": 3, "step": 6500, "reconstruction_ce": 2.994537830352783, "accuracy": 0.515625}
+{"utc": "2026-12-14T16:57:10.421878+00:00", "event": "epoch_completed", "name": "MS-4-sampled", "epoch": 3, "validation_ce": 3.1138516206578184, "validation_accuracy": 0.5045319790046656, "active_codes": [21, 113, 212], "seconds": 214.33115799998632}
+{"utc": "2026-12-14T16:57:10.459251+00:00", "event": "arm_completed", "name": "MS-4-sampled", "seconds": 214.3321512999828}
+{"utc": "2026-12-14T16:57:10.811489+00:00", "event": "arm_started", "name": "MS-4-kmeans", "config": {"name": "MS-4-kmeans", "family": "ms", "scales": [16, 64, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "kmeans", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T16:57:15.255788+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 250, "reconstruction_ce": 5.505688667297363, "accuracy": 0.388671875}
+{"utc": "2026-12-14T16:57:19.731822+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 500, "reconstruction_ce": 4.828581809997559, "accuracy": 0.4794921875}
+{"utc": "2026-12-14T16:57:24.222875+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 750, "reconstruction_ce": 4.206923961639404, "accuracy": 0.5068359375}
+{"utc": "2026-12-14T16:57:28.607124+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 1000, "reconstruction_ce": 4.2553815841674805, "accuracy": 0.49609375}
+{"utc": "2026-12-14T16:57:33.046821+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 1250, "reconstruction_ce": 4.060604095458984, "accuracy": 0.49609375}
+{"utc": "2026-12-14T16:57:37.493889+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 1500, "reconstruction_ce": 4.189723014831543, "accuracy": 0.4736328125}
+{"utc": "2026-12-14T16:57:42.006337+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 1750, "reconstruction_ce": 3.491781711578369, "accuracy": 0.533203125}
+{"utc": "2026-12-14T16:57:46.460255+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 1, "step": 2000, "reconstruction_ce": 3.482872247695923, "accuracy": 0.5078125}
+{"utc": "2026-12-14T16:58:21.560178+00:00", "event": "epoch_completed", "name": "MS-4-kmeans", "epoch": 1, "validation_ce": 3.4881987828798033, "validation_accuracy": 0.5095661612234318, "active_codes": [265, 303, 327], "seconds": 71.0972841999901}
+{"utc": "2026-12-14T16:58:21.780895+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 2250, "reconstruction_ce": 3.3362555503845215, "accuracy": 0.541015625}
+{"utc": "2026-12-14T16:58:26.198879+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 2500, "reconstruction_ce": 3.55106258392334, "accuracy": 0.4970703125}
+{"utc": "2026-12-14T16:58:30.688370+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 2750, "reconstruction_ce": 3.606738328933716, "accuracy": 0.5078125}
+{"utc": "2026-12-14T16:58:35.241833+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 3000, "reconstruction_ce": 3.2161593437194824, "accuracy": 0.5234375}
+{"utc": "2026-12-14T16:58:39.729261+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 3250, "reconstruction_ce": 3.3071765899658203, "accuracy": 0.51953125}
+{"utc": "2026-12-14T16:58:44.260933+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 3500, "reconstruction_ce": 2.9419004917144775, "accuracy": 0.5478515625}
+{"utc": "2026-12-14T16:58:48.747094+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 3750, "reconstruction_ce": 2.8738372325897217, "accuracy": 0.55078125}
+{"utc": "2026-12-14T16:58:53.169423+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 4000, "reconstruction_ce": 2.701237440109253, "accuracy": 0.5927734375}
+{"utc": "2026-12-14T16:58:57.641240+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 2, "step": 4250, "reconstruction_ce": 2.772726535797119, "accuracy": 0.56640625}
+{"utc": "2026-12-14T16:59:33.494399+00:00", "event": "epoch_completed", "name": "MS-4-kmeans", "epoch": 2, "validation_ce": 3.0148319562770594, "validation_accuracy": 0.5325379082426127, "active_codes": [182, 291, 319], "seconds": 143.03100519999862}
+{"utc": "2026-12-14T16:59:33.963683+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 4500, "reconstruction_ce": 2.7495927810668945, "accuracy": 0.5693359375}
+{"utc": "2026-12-14T16:59:38.399871+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 4750, "reconstruction_ce": 2.9901394844055176, "accuracy": 0.533203125}
+{"utc": "2026-12-14T16:59:42.916176+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 5000, "reconstruction_ce": 3.002540111541748, "accuracy": 0.5205078125}
+{"utc": "2026-12-14T16:59:47.467704+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 5250, "reconstruction_ce": 2.733549118041992, "accuracy": 0.5478515625}
+{"utc": "2026-12-14T16:59:51.965041+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 5500, "reconstruction_ce": 2.7789196968078613, "accuracy": 0.5537109375}
+{"utc": "2026-12-14T16:59:56.457751+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 5750, "reconstruction_ce": 2.927863121032715, "accuracy": 0.5302734375}
+{"utc": "2026-12-14T17:00:00.952068+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 6000, "reconstruction_ce": 2.6363625526428223, "accuracy": 0.564453125}
+{"utc": "2026-12-14T17:00:05.431565+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 6250, "reconstruction_ce": 2.8483057022094727, "accuracy": 0.544921875}
+{"utc": "2026-12-14T17:00:09.994418+00:00", "event": "progress", "name": "MS-4-kmeans", "epoch": 3, "step": 6500, "reconstruction_ce": 2.671574354171753, "accuracy": 0.5517578125}
+{"utc": "2026-12-14T17:00:46.306350+00:00", "event": "epoch_completed", "name": "MS-4-kmeans", "epoch": 3, "validation_ce": 2.7683511806189425, "validation_accuracy": 0.5454048405909798, "active_codes": [111, 279, 311], "seconds": 215.84372760000406}
+{"utc": "2026-12-14T17:00:46.350055+00:00", "event": "arm_completed", "name": "MS-4-kmeans", "seconds": 215.8448337999871}
+{"utc": "2026-12-14T17:00:46.660007+00:00", "event": "arm_started", "name": "RATE-RVQ2-K64", "config": {"name": "RATE-RVQ2-K64", "family": "rvq", "scales": [128, 128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 64, "epochs": 3}}
+{"utc": "2026-12-14T17:00:50.810638+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 250, "reconstruction_ce": 6.66619873046875, "accuracy": 0.1572265625}
+{"utc": "2026-12-14T17:00:54.931004+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 500, "reconstruction_ce": 6.119625568389893, "accuracy": 0.1904296875}
+{"utc": "2026-12-14T17:00:59.124431+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 750, "reconstruction_ce": 5.092832088470459, "accuracy": 0.314453125}
+{"utc": "2026-12-14T17:01:03.222782+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 1000, "reconstruction_ce": 4.912662029266357, "accuracy": 0.3349609375}
+{"utc": "2026-12-14T17:01:07.379871+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 1250, "reconstruction_ce": 4.690878868103027, "accuracy": 0.3427734375}
+{"utc": "2026-12-14T17:01:11.453869+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 1500, "reconstruction_ce": 4.756503105163574, "accuracy": 0.3330078125}
+{"utc": "2026-12-14T17:01:15.592061+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 1750, "reconstruction_ce": 3.864928722381592, "accuracy": 0.40625}
+{"utc": "2026-12-14T17:01:19.778814+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 1, "step": 2000, "reconstruction_ce": 3.879530191421509, "accuracy": 0.3984375}
+{"utc": "2026-12-14T17:01:50.208471+00:00", "event": "epoch_completed", "name": "RATE-RVQ2-K64", "epoch": 1, "validation_ce": 3.8448078919099737, "validation_accuracy": 0.394189022809746, "active_codes": [30, 41], "seconds": 63.85634460000438}
+{"utc": "2026-12-14T17:01:50.422170+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 2250, "reconstruction_ce": 3.7001943588256836, "accuracy": 0.4267578125}
+{"utc": "2026-12-14T17:01:54.635509+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 2500, "reconstruction_ce": 3.8559956550598145, "accuracy": 0.396484375}
+{"utc": "2026-12-14T17:01:58.800986+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 2750, "reconstruction_ce": 3.9132869243621826, "accuracy": 0.412109375}
+{"utc": "2026-12-14T17:02:02.955639+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 3000, "reconstruction_ce": 3.6455938816070557, "accuracy": 0.4130859375}
+{"utc": "2026-12-14T17:02:07.074477+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 3250, "reconstruction_ce": 3.541569232940674, "accuracy": 0.451171875}
+{"utc": "2026-12-14T17:02:11.259130+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 3500, "reconstruction_ce": 3.1843953132629395, "accuracy": 0.470703125}
+{"utc": "2026-12-14T17:02:15.447381+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 3750, "reconstruction_ce": 3.137779712677002, "accuracy": 0.5048828125}
+{"utc": "2026-12-14T17:02:19.790273+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 4000, "reconstruction_ce": 3.111225128173828, "accuracy": 0.4814453125}
+{"utc": "2026-12-14T17:02:24.072086+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 2, "step": 4250, "reconstruction_ce": 3.0308902263641357, "accuracy": 0.48828125}
+{"utc": "2026-12-14T17:02:55.295138+00:00", "event": "epoch_completed", "name": "RATE-RVQ2-K64", "epoch": 2, "validation_ce": 3.2857218583424888, "validation_accuracy": 0.46103470062208396, "active_codes": [32, 36], "seconds": 128.94145089999074}
+{"utc": "2026-12-14T17:02:55.723477+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 4500, "reconstruction_ce": 3.054898262023926, "accuracy": 0.4931640625}
+{"utc": "2026-12-14T17:02:59.888189+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 4750, "reconstruction_ce": 3.347093343734741, "accuracy": 0.4638671875}
+{"utc": "2026-12-14T17:03:03.962563+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 5000, "reconstruction_ce": 3.271618604660034, "accuracy": 0.46484375}
+{"utc": "2026-12-14T17:03:08.117186+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 5250, "reconstruction_ce": 3.01765775680542, "accuracy": 0.4765625}
+{"utc": "2026-12-14T17:03:12.380489+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 5500, "reconstruction_ce": 3.11674427986145, "accuracy": 0.498046875}
+{"utc": "2026-12-14T17:03:16.505012+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 5750, "reconstruction_ce": 3.273857831954956, "accuracy": 0.4716796875}
+{"utc": "2026-12-14T17:03:20.621743+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 6000, "reconstruction_ce": 2.86789608001709, "accuracy": 0.51953125}
+{"utc": "2026-12-14T17:03:24.998390+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 6250, "reconstruction_ce": 3.18025541305542, "accuracy": 0.4609375}
+{"utc": "2026-12-14T17:03:29.184870+00:00", "event": "progress", "name": "RATE-RVQ2-K64", "epoch": 3, "step": 6500, "reconstruction_ce": 2.9240007400512695, "accuracy": 0.5009765625}
+{"utc": "2026-12-14T17:03:35.548772+00:00", "event": "checkpoint_evaluated", "name": "MS-4-kmeans", "split": "preflight", "accuracy": 0.60546875, "ce": 2.5211057662963867, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:03:59.491498+00:00", "event": "epoch_completed", "name": "RATE-RVQ2-K64", "epoch": 3, "validation_ce": 2.8757550387632174, "validation_accuracy": 0.49880524235355106, "active_codes": [31, 36], "seconds": 193.138489200006}
+{"utc": "2026-12-14T17:03:59.525300+00:00", "event": "arm_completed", "name": "RATE-RVQ2-K64", "seconds": 193.13948290000553}
+{"utc": "2026-12-14T17:03:59.808645+00:00", "event": "arm_started", "name": "RATE-VQ1-K1024", "config": {"name": "RATE-VQ1-K1024", "family": "rvq", "scales": [128], "seed": 42, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 1024, "epochs": 3}}
+{"utc": "2026-12-14T17:04:03.725883+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 250, "reconstruction_ce": 7.080303192138672, "accuracy": 0.1337890625}
+{"utc": "2026-12-14T17:04:07.610338+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 500, "reconstruction_ce": 6.685495853424072, "accuracy": 0.1337890625}
+{"utc": "2026-12-14T17:04:11.525171+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 750, "reconstruction_ce": 6.164153099060059, "accuracy": 0.1953125}
+{"utc": "2026-12-14T17:04:15.338107+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 1000, "reconstruction_ce": 6.147923469543457, "accuracy": 0.19140625}
+{"utc": "2026-12-14T17:04:19.202246+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 1250, "reconstruction_ce": 5.928448677062988, "accuracy": 0.21875}
+{"utc": "2026-12-14T17:04:23.116497+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 1500, "reconstruction_ce": 5.894687652587891, "accuracy": 0.20703125}
+{"utc": "2026-12-14T17:04:26.958111+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 1750, "reconstruction_ce": 5.1953020095825195, "accuracy": 0.30078125}
+{"utc": "2026-12-14T17:04:30.890800+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 1, "step": 2000, "reconstruction_ce": 5.32684326171875, "accuracy": 0.283203125}
+{"utc": "2026-12-14T17:04:57.629430+00:00", "event": "epoch_completed", "name": "RATE-VQ1-K1024", "epoch": 1, "validation_ce": 5.462044867658442, "validation_accuracy": 0.27588776568170037, "active_codes": [64], "seconds": 58.101087199989706}
+{"utc": "2026-12-14T17:04:57.824752+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 2250, "reconstruction_ce": 5.411550521850586, "accuracy": 0.25}
+{"utc": "2026-12-14T17:05:01.664140+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 2500, "reconstruction_ce": 5.1682353019714355, "accuracy": 0.3486328125}
+{"utc": "2026-12-14T17:05:05.535243+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 2750, "reconstruction_ce": 5.262205123901367, "accuracy": 0.3291015625}
+{"utc": "2026-12-14T17:05:09.412010+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 3000, "reconstruction_ce": 5.130665302276611, "accuracy": 0.3251953125}
+{"utc": "2026-12-14T17:05:13.219147+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 3250, "reconstruction_ce": 5.187863349914551, "accuracy": 0.330078125}
+{"utc": "2026-12-14T17:05:17.078078+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 3500, "reconstruction_ce": 4.893489837646484, "accuracy": 0.3564453125}
+{"utc": "2026-12-14T17:05:21.035068+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 3750, "reconstruction_ce": 4.7950520515441895, "accuracy": 0.35546875}
+{"utc": "2026-12-14T17:05:24.882453+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 4000, "reconstruction_ce": 4.804816246032715, "accuracy": 0.353515625}
+{"utc": "2026-12-14T17:05:28.961635+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 2, "step": 4250, "reconstruction_ce": 4.844324111938477, "accuracy": 0.34375}
+{"utc": "2026-12-14T17:05:55.633548+00:00", "event": "epoch_completed", "name": "RATE-VQ1-K1024", "epoch": 2, "validation_ce": 5.121835621111501, "validation_accuracy": 0.3226615150336962, "active_codes": [50], "seconds": 116.10595110000577}
+{"utc": "2026-12-14T17:05:56.023551+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 4500, "reconstruction_ce": 4.831179618835449, "accuracy": 0.337890625}
+{"utc": "2026-12-14T17:05:59.964013+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 4750, "reconstruction_ce": 5.1428632736206055, "accuracy": 0.3251953125}
+{"utc": "2026-12-14T17:06:03.883143+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 5000, "reconstruction_ce": 5.095925331115723, "accuracy": 0.3466796875}
+{"utc": "2026-12-14T17:06:07.899015+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 5250, "reconstruction_ce": 4.951489448547363, "accuracy": 0.3359375}
+{"utc": "2026-12-14T17:06:11.820294+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 5500, "reconstruction_ce": 5.001155853271484, "accuracy": 0.3408203125}
+{"utc": "2026-12-14T17:06:15.735454+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 5750, "reconstruction_ce": 5.114297389984131, "accuracy": 0.34765625}
+{"utc": "2026-12-14T17:06:19.619355+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 6000, "reconstruction_ce": 4.913634777069092, "accuracy": 0.3603515625}
+{"utc": "2026-12-14T17:06:23.517111+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 6250, "reconstruction_ce": 5.114642143249512, "accuracy": 0.3330078125}
+{"utc": "2026-12-14T17:06:27.359421+00:00", "event": "progress", "name": "RATE-VQ1-K1024", "epoch": 3, "step": 6500, "reconstruction_ce": 4.907757759094238, "accuracy": 0.345703125}
+{"utc": "2026-12-14T17:06:54.039434+00:00", "event": "epoch_completed", "name": "RATE-VQ1-K1024", "epoch": 3, "validation_ce": 5.028874988071408, "validation_accuracy": 0.33404208786936235, "active_codes": [54], "seconds": 174.51065919999382}
+{"utc": "2026-12-14T17:06:54.073136+00:00", "event": "arm_completed", "name": "RATE-VQ1-K1024", "seconds": 174.5120437000005}
+{"utc": "2026-12-14T17:06:54.074702+00:00", "event": "batch_finished", "failures": []}
+{"utc": "2026-12-14T17:07:10.437365+00:00", "event": "arm_started", "name": "MS-4-kmeans-seed-43", "config": {"name": "MS-4-kmeans-seed-43", "family": "ms", "scales": [16, 64, 128], "seed": 43, "beta": 0.25, "weighting": "sum", "initialization": "kmeans", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T17:07:14.985492+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 250, "reconstruction_ce": 5.555563926696777, "accuracy": 0.4072265625}
+{"utc": "2026-12-14T17:07:19.443664+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 500, "reconstruction_ce": 4.770288467407227, "accuracy": 0.474609375}
+{"utc": "2026-12-14T17:07:23.877523+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 750, "reconstruction_ce": 4.803552627563477, "accuracy": 0.4453125}
+{"utc": "2026-12-14T17:07:28.345405+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 1000, "reconstruction_ce": 4.342436790466309, "accuracy": 0.484375}
+{"utc": "2026-12-14T17:07:32.841871+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 1250, "reconstruction_ce": 3.9721508026123047, "accuracy": 0.505859375}
+{"utc": "2026-12-14T17:07:37.366828+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 1500, "reconstruction_ce": 3.7409701347351074, "accuracy": 0.509765625}
+{"utc": "2026-12-14T17:07:41.813266+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 1750, "reconstruction_ce": 3.6890296936035156, "accuracy": 0.501953125}
+{"utc": "2026-12-14T17:07:46.242628+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 1, "step": 2000, "reconstruction_ce": 3.214531898498535, "accuracy": 0.5556640625}
+{"utc": "2026-12-14T17:08:21.739363+00:00", "event": "epoch_completed", "name": "MS-4-kmeans-seed-43", "epoch": 1, "validation_ce": 3.506648314808736, "validation_accuracy": 0.5061843895800933, "active_codes": [246, 298, 322], "seconds": 74.76766689997748}
+{"utc": "2026-12-14T17:08:21.961078+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 2250, "reconstruction_ce": 3.4236154556274414, "accuracy": 0.5224609375}
+{"utc": "2026-12-14T17:08:26.425352+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 2500, "reconstruction_ce": 3.3696556091308594, "accuracy": 0.52734375}
+{"utc": "2026-12-14T17:08:30.757771+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 2750, "reconstruction_ce": 2.9927597045898438, "accuracy": 0.5654296875}
+{"utc": "2026-12-14T17:08:35.139681+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 3000, "reconstruction_ce": 3.117091655731201, "accuracy": 0.5341796875}
+{"utc": "2026-12-14T17:08:39.465072+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 3250, "reconstruction_ce": 3.378490447998047, "accuracy": 0.4931640625}
+{"utc": "2026-12-14T17:08:43.968024+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 3500, "reconstruction_ce": 3.190253734588623, "accuracy": 0.5244140625}
+{"utc": "2026-12-14T17:08:48.665133+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 3750, "reconstruction_ce": 2.928274393081665, "accuracy": 0.5556640625}
+{"utc": "2026-12-14T17:08:53.365140+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 4000, "reconstruction_ce": 3.0341811180114746, "accuracy": 0.5302734375}
+{"utc": "2026-12-14T17:08:57.820060+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 2, "step": 4250, "reconstruction_ce": 3.325505256652832, "accuracy": 0.5087890625}
+{"utc": "2026-12-14T17:09:32.384275+00:00", "event": "epoch_completed", "name": "MS-4-kmeans-seed-43", "epoch": 2, "validation_ce": 3.052565721232017, "validation_accuracy": 0.5289657853810265, "active_codes": [156, 281, 313], "seconds": 145.41245829997933}
+{"utc": "2026-12-14T17:09:32.817638+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 4500, "reconstruction_ce": 2.8645823001861572, "accuracy": 0.533203125}
+{"utc": "2026-12-14T17:09:37.149231+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 4750, "reconstruction_ce": 3.1195077896118164, "accuracy": 0.525390625}
+{"utc": "2026-12-14T17:09:41.533014+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 5000, "reconstruction_ce": 2.651308536529541, "accuracy": 0.580078125}
+{"utc": "2026-12-14T17:09:45.917459+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 5250, "reconstruction_ce": 2.8468503952026367, "accuracy": 0.5537109375}
+{"utc": "2026-12-14T17:09:50.305737+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 5500, "reconstruction_ce": 2.5780081748962402, "accuracy": 0.5830078125}
+{"utc": "2026-12-14T17:09:54.637342+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 5750, "reconstruction_ce": 2.566213607788086, "accuracy": 0.5673828125}
+{"utc": "2026-12-14T17:09:58.993099+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 6000, "reconstruction_ce": 2.821425676345825, "accuracy": 0.5537109375}
+{"utc": "2026-12-14T17:10:03.473535+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 6250, "reconstruction_ce": 2.6918997764587402, "accuracy": 0.5703125}
+{"utc": "2026-12-14T17:10:08.170970+00:00", "event": "progress", "name": "MS-4-kmeans-seed-43", "epoch": 3, "step": 6500, "reconstruction_ce": 3.1474246978759766, "accuracy": 0.5224609375}
+{"utc": "2026-12-14T17:10:44.796905+00:00", "event": "epoch_completed", "name": "MS-4-kmeans-seed-43", "epoch": 3, "validation_ce": 2.8210166575934617, "validation_accuracy": 0.5424361715914982, "active_codes": [96, 277, 312], "seconds": 217.8259286999819}
+{"utc": "2026-12-14T17:10:44.843322+00:00", "event": "arm_completed", "name": "MS-4-kmeans-seed-43", "seconds": 217.82688899998902}
+{"utc": "2026-12-14T17:10:45.132287+00:00", "event": "arm_started", "name": "VQ1-seed-43", "config": {"name": "VQ1-seed-43", "family": "rvq", "scales": [128], "seed": 43, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T17:10:48.891305+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 250, "reconstruction_ce": 7.106491565704346, "accuracy": 0.1318359375}
+{"utc": "2026-12-14T17:10:52.757036+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 500, "reconstruction_ce": 6.51446008682251, "accuracy": 0.125}
+{"utc": "2026-12-14T17:10:56.479618+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 750, "reconstruction_ce": 6.5998663902282715, "accuracy": 0.1396484375}
+{"utc": "2026-12-14T17:11:00.189331+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 1000, "reconstruction_ce": 6.205755710601807, "accuracy": 0.1826171875}
+{"utc": "2026-12-14T17:11:03.858495+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 1250, "reconstruction_ce": 5.933813095092773, "accuracy": 0.1904296875}
+{"utc": "2026-12-14T17:11:07.523069+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 1500, "reconstruction_ce": 5.659867286682129, "accuracy": 0.2294921875}
+{"utc": "2026-12-14T17:11:11.214465+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 1750, "reconstruction_ce": 5.685880661010742, "accuracy": 0.22265625}
+{"utc": "2026-12-14T17:11:14.862119+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 1, "step": 2000, "reconstruction_ce": 5.228869915008545, "accuracy": 0.3046875}
+{"utc": "2026-12-14T17:11:40.250338+00:00", "event": "epoch_completed", "name": "VQ1-seed-43", "epoch": 1, "validation_ce": 5.4760875153133695, "validation_accuracy": 0.2921526697770866, "active_codes": [47], "seconds": 55.4021986000007}
+{"utc": "2026-12-14T17:11:40.434834+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 2250, "reconstruction_ce": 5.473886489868164, "accuracy": 0.291015625}
+{"utc": "2026-12-14T17:11:44.218524+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 2500, "reconstruction_ce": 5.2182512283325195, "accuracy": 0.3212890625}
+{"utc": "2026-12-14T17:11:47.996610+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 2750, "reconstruction_ce": 4.935962677001953, "accuracy": 0.3671875}
+{"utc": "2026-12-14T17:11:51.716288+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 3000, "reconstruction_ce": 5.118633270263672, "accuracy": 0.337890625}
+{"utc": "2026-12-14T17:11:55.385150+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 3250, "reconstruction_ce": 5.404697895050049, "accuracy": 0.314453125}
+{"utc": "2026-12-14T17:11:59.039448+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 3500, "reconstruction_ce": 5.207210540771484, "accuracy": 0.330078125}
+{"utc": "2026-12-14T17:12:03.053695+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 3750, "reconstruction_ce": 5.026209831237793, "accuracy": 0.3310546875}
+{"utc": "2026-12-14T17:12:06.897160+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 4000, "reconstruction_ce": 5.221025466918945, "accuracy": 0.337890625}
+{"utc": "2026-12-14T17:12:10.650030+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 2, "step": 4250, "reconstruction_ce": 5.449857711791992, "accuracy": 0.3154296875}
+{"utc": "2026-12-14T17:12:35.823320+00:00", "event": "epoch_completed", "name": "VQ1-seed-43", "epoch": 2, "validation_ce": 5.288399053645789, "validation_accuracy": 0.29348512830482115, "active_codes": [40], "seconds": 110.97517980000703}
+{"utc": "2026-12-14T17:12:36.195157+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 4500, "reconstruction_ce": 5.3486480712890625, "accuracy": 0.28515625}
+{"utc": "2026-12-14T17:12:39.908522+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 4750, "reconstruction_ce": 5.368255615234375, "accuracy": 0.2978515625}
+{"utc": "2026-12-14T17:12:43.709793+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 5000, "reconstruction_ce": 4.900049686431885, "accuracy": 0.310546875}
+{"utc": "2026-12-14T17:12:47.476127+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 5250, "reconstruction_ce": 5.235060691833496, "accuracy": 0.2890625}
+{"utc": "2026-12-14T17:12:51.238647+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 5500, "reconstruction_ce": 4.905706405639648, "accuracy": 0.3095703125}
+{"utc": "2026-12-14T17:12:55.000870+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 5750, "reconstruction_ce": 4.7641801834106445, "accuracy": 0.30859375}
+{"utc": "2026-12-14T17:12:58.796872+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 6000, "reconstruction_ce": 4.980320930480957, "accuracy": 0.328125}
+{"utc": "2026-12-14T17:13:02.583632+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 6250, "reconstruction_ce": 4.873646259307861, "accuracy": 0.3251953125}
+{"utc": "2026-12-14T17:13:06.271294+00:00", "event": "progress", "name": "VQ1-seed-43", "epoch": 3, "step": 6500, "reconstruction_ce": 5.313777923583984, "accuracy": 0.294921875}
+{"utc": "2026-12-14T17:13:30.941108+00:00", "event": "epoch_completed", "name": "VQ1-seed-43", "epoch": 3, "validation_ce": 5.032160669982341, "validation_accuracy": 0.3293845580611716, "active_codes": [42], "seconds": 166.09308890000102}
+{"utc": "2026-12-14T17:13:30.973414+00:00", "event": "arm_completed", "name": "VQ1-seed-43", "seconds": 166.0940971999953}
+{"utc": "2026-12-14T17:13:31.316304+00:00", "event": "arm_started", "name": "MS-4-kmeans-seed-44", "config": {"name": "MS-4-kmeans-seed-44", "family": "ms", "scales": [16, 64, 128], "seed": 44, "beta": 0.25, "weighting": "sum", "initialization": "kmeans", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T17:13:35.729660+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 250, "reconstruction_ce": 5.687132835388184, "accuracy": 0.390625}
+{"utc": "2026-12-14T17:13:39.996035+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 500, "reconstruction_ce": 4.842294692993164, "accuracy": 0.46875}
+{"utc": "2026-12-14T17:13:44.343042+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 750, "reconstruction_ce": 4.525792121887207, "accuracy": 0.48828125}
+{"utc": "2026-12-14T17:13:48.557612+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 1000, "reconstruction_ce": 4.693464279174805, "accuracy": 0.4580078125}
+{"utc": "2026-12-14T17:13:52.905436+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 1250, "reconstruction_ce": 3.9393622875213623, "accuracy": 0.513671875}
+{"utc": "2026-12-14T17:13:57.212414+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 1500, "reconstruction_ce": 3.9838576316833496, "accuracy": 0.4853515625}
+{"utc": "2026-12-14T17:14:01.488736+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 1750, "reconstruction_ce": 3.5886316299438477, "accuracy": 0.5126953125}
+{"utc": "2026-12-14T17:14:05.941181+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 1, "step": 2000, "reconstruction_ce": 3.5681686401367188, "accuracy": 0.5322265625}
+{"utc": "2026-12-14T17:14:41.421180+00:00", "event": "epoch_completed", "name": "MS-4-kmeans-seed-44", "epoch": 1, "validation_ce": 3.560223433685896, "validation_accuracy": 0.5026649170554691, "active_codes": [203, 305, 327], "seconds": 70.44456880001235}
+{"utc": "2026-12-14T17:14:41.636271+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 2250, "reconstruction_ce": 3.7670421600341797, "accuracy": 0.4765625}
+{"utc": "2026-12-14T17:14:45.946239+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 2500, "reconstruction_ce": 3.4991371631622314, "accuracy": 0.51171875}
+{"utc": "2026-12-14T17:14:50.347540+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 2750, "reconstruction_ce": 3.3291430473327637, "accuracy": 0.525390625}
+{"utc": "2026-12-14T17:14:54.757024+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 3000, "reconstruction_ce": 3.1124706268310547, "accuracy": 0.5380859375}
+{"utc": "2026-12-14T17:14:59.129930+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 3250, "reconstruction_ce": 3.218104362487793, "accuracy": 0.52734375}
+{"utc": "2026-12-14T17:15:03.566973+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 3500, "reconstruction_ce": 3.164625406265259, "accuracy": 0.517578125}
+{"utc": "2026-12-14T17:15:07.920207+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 3750, "reconstruction_ce": 3.1027677059173584, "accuracy": 0.544921875}
+{"utc": "2026-12-14T17:15:12.202624+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 4000, "reconstruction_ce": 3.2109122276306152, "accuracy": 0.513671875}
+{"utc": "2026-12-14T17:15:16.504682+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 2, "step": 4250, "reconstruction_ce": 3.11240816116333, "accuracy": 0.517578125}
+{"utc": "2026-12-14T17:15:50.857810+00:00", "event": "epoch_completed", "name": "MS-4-kmeans-seed-44", "epoch": 2, "validation_ce": 3.102522843609578, "validation_accuracy": 0.5230081972524624, "active_codes": [113, 285, 306], "seconds": 139.88096450001467}
+{"utc": "2026-12-14T17:15:51.311739+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 4500, "reconstruction_ce": 3.037062644958496, "accuracy": 0.52734375}
+{"utc": "2026-12-14T17:15:55.688898+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 4750, "reconstruction_ce": 3.332317590713501, "accuracy": 0.498046875}
+{"utc": "2026-12-14T17:15:59.923682+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 5000, "reconstruction_ce": 3.033555030822754, "accuracy": 0.51953125}
+{"utc": "2026-12-14T17:16:04.218619+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 5250, "reconstruction_ce": 2.9710254669189453, "accuracy": 0.5390625}
+{"utc": "2026-12-14T17:16:08.460186+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 5500, "reconstruction_ce": 2.837224006652832, "accuracy": 0.5498046875}
+{"utc": "2026-12-14T17:16:12.739877+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 5750, "reconstruction_ce": 2.8781957626342773, "accuracy": 0.544921875}
+{"utc": "2026-12-14T17:16:16.972021+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 6000, "reconstruction_ce": 2.77561092376709, "accuracy": 0.544921875}
+{"utc": "2026-12-14T17:16:21.231111+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 6250, "reconstruction_ce": 2.389340400695801, "accuracy": 0.5869140625}
+{"utc": "2026-12-14T17:16:25.513866+00:00", "event": "progress", "name": "MS-4-kmeans-seed-44", "epoch": 3, "step": 6500, "reconstruction_ce": 2.831324815750122, "accuracy": 0.5400390625}
+{"utc": "2026-12-14T17:16:59.608434+00:00", "event": "epoch_completed", "name": "MS-4-kmeans-seed-44", "epoch": 3, "validation_ce": 2.8564629547332716, "validation_accuracy": 0.5360006804043546, "active_codes": [58, 285, 296], "seconds": 208.6317090000084}
+{"utc": "2026-12-14T17:16:59.646035+00:00", "event": "arm_completed", "name": "MS-4-kmeans-seed-44", "seconds": 208.63258520001546}
+{"utc": "2026-12-14T17:16:59.924227+00:00", "event": "arm_started", "name": "VQ1-seed-44", "config": {"name": "VQ1-seed-44", "family": "rvq", "scales": [128], "seed": 44, "beta": 0.25, "weighting": "sum", "initialization": "gaussian", "codebook_size": 512, "epochs": 3}}
+{"utc": "2026-12-14T17:17:03.336588+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 250, "reconstruction_ce": 6.981284141540527, "accuracy": 0.14453125}
+{"utc": "2026-12-14T17:17:06.879648+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 500, "reconstruction_ce": 6.545906066894531, "accuracy": 0.181640625}
+{"utc": "2026-12-14T17:17:10.371749+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 750, "reconstruction_ce": 6.178483963012695, "accuracy": 0.1904296875}
+{"utc": "2026-12-14T17:17:13.888631+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 1000, "reconstruction_ce": 6.446511268615723, "accuracy": 0.17578125}
+{"utc": "2026-12-14T17:17:17.319218+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 1250, "reconstruction_ce": 5.950652599334717, "accuracy": 0.189453125}
+{"utc": "2026-12-14T17:17:20.764056+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 1500, "reconstruction_ce": 6.091744422912598, "accuracy": 0.228515625}
+{"utc": "2026-12-14T17:17:24.573887+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 1750, "reconstruction_ce": 5.677089214324951, "accuracy": 0.2421875}
+{"utc": "2026-12-14T17:17:28.660972+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 1, "step": 2000, "reconstruction_ce": 5.725191116333008, "accuracy": 0.2421875}
+{"utc": "2026-12-14T17:17:54.240266+00:00", "event": "epoch_completed", "name": "VQ1-seed-44", "epoch": 1, "validation_ce": 5.5968657840157245, "validation_accuracy": 0.23472735225505442, "active_codes": [33], "seconds": 54.59024290001253}
+{"utc": "2026-12-14T17:17:54.410911+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 2250, "reconstruction_ce": 5.790554523468018, "accuracy": 0.2373046875}
+{"utc": "2026-12-14T17:17:57.845767+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 2500, "reconstruction_ce": 5.48838996887207, "accuracy": 0.283203125}
+{"utc": "2026-12-14T17:18:01.276879+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 2750, "reconstruction_ce": 5.458975791931152, "accuracy": 0.2841796875}
+{"utc": "2026-12-14T17:18:04.807759+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 3000, "reconstruction_ce": 5.278874397277832, "accuracy": 0.3046875}
+{"utc": "2026-12-14T17:18:08.239179+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 3250, "reconstruction_ce": 5.400463104248047, "accuracy": 0.2890625}
+{"utc": "2026-12-14T17:18:11.710953+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 3500, "reconstruction_ce": 5.513309478759766, "accuracy": 0.2939453125}
+{"utc": "2026-12-14T17:18:15.220045+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 3750, "reconstruction_ce": 5.277049541473389, "accuracy": 0.3193359375}
+{"utc": "2026-12-14T17:18:18.614821+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 4000, "reconstruction_ce": 5.36093282699585, "accuracy": 0.3330078125}
+{"utc": "2026-12-14T17:18:21.979372+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 2, "step": 4250, "reconstruction_ce": 5.4982709884643555, "accuracy": 0.2646484375}
+{"utc": "2026-12-14T17:18:46.048355+00:00", "event": "epoch_completed", "name": "VQ1-seed-44", "epoch": 2, "validation_ce": 5.383566099476357, "validation_accuracy": 0.3090169777086573, "active_codes": [26], "seconds": 106.39950400000089}
+{"utc": "2026-12-14T17:18:46.408841+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 4500, "reconstruction_ce": 5.364121437072754, "accuracy": 0.3173828125}
+{"utc": "2026-12-14T17:18:49.822761+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 4750, "reconstruction_ce": 5.787171840667725, "accuracy": 0.3125}
+{"utc": "2026-12-14T17:18:53.289447+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 5000, "reconstruction_ce": 5.597673416137695, "accuracy": 0.2294921875}
+{"utc": "2026-12-14T17:18:56.689682+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 5250, "reconstruction_ce": 5.39971923828125, "accuracy": 0.2568359375}
+{"utc": "2026-12-14T17:19:00.103774+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 5500, "reconstruction_ce": 5.294164657592773, "accuracy": 0.2705078125}
+{"utc": "2026-12-14T17:19:03.556676+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 5750, "reconstruction_ce": 5.637194633483887, "accuracy": 0.2763671875}
+{"utc": "2026-12-14T17:19:06.962790+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 6000, "reconstruction_ce": 5.63752555847168, "accuracy": 0.255859375}
+{"utc": "2026-12-14T17:19:10.370389+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 6250, "reconstruction_ce": 5.20174503326416, "accuracy": 0.287109375}
+{"utc": "2026-12-14T17:19:13.844219+00:00", "event": "progress", "name": "VQ1-seed-44", "epoch": 3, "step": 6500, "reconstruction_ce": 5.29304838180542, "accuracy": 0.3017578125}
+{"utc": "2026-12-14T17:19:37.901925+00:00", "event": "epoch_completed", "name": "VQ1-seed-44", "epoch": 3, "validation_ce": 5.366131879926161, "validation_accuracy": 0.29205141912908245, "active_codes": [31], "seconds": 158.25241149999783}
+{"utc": "2026-12-14T17:19:37.932823+00:00", "event": "arm_completed", "name": "VQ1-seed-44", "seconds": 158.25345720001496}
+{"utc": "2026-12-14T17:19:37.932823+00:00", "event": "batch_finished", "failures": []}
+{"utc": "2026-12-14T17:19:38.528755+00:00", "event": "final_selection_frozen", "selected_ms": "MS-4-kmeans", "selected_baseline": "RVQ-1", "rule": "Validation CE among sub-15-bit primary reference and one-factor ablations", "selected_seed": 42, "further_hyperparameter_search_after_test": false}
+{"utc": "2026-12-14T17:19:57.175170+00:00", "event": "checkpoint_evaluated", "name": "MS-1", "split": "validation", "accuracy": 0.5367539852255054, "ce": 3.031942353463655, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:05.069073+00:00", "event": "checkpoint_evaluated", "name": "MS-2", "split": "validation", "accuracy": 0.4795919193882841, "ce": 3.556272339734344, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:13.733417+00:00", "event": "checkpoint_evaluated", "name": "MS-3", "split": "validation", "accuracy": 0.4956664722654225, "ce": 3.493522953035425, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:20.460785+00:00", "event": "checkpoint_evaluated", "name": "MS-4", "split": "validation", "accuracy": 0.5033169712286159, "ce": 3.243900698908504, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:27.216320+00:00", "event": "checkpoint_evaluated", "name": "MS-4-beta-0.1", "split": "validation", "accuracy": 0.5088007063245205, "ce": 3.1918701021828264, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:33.898356+00:00", "event": "checkpoint_evaluated", "name": "MS-4-beta-0.5", "split": "validation", "accuracy": 0.5007047045101088, "ce": 3.374779647468223, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:40.601031+00:00", "event": "checkpoint_evaluated", "name": "MS-4-beta-1.0", "split": "validation", "accuracy": 0.5116721747019181, "ce": 3.4064239176398674, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:47.299904+00:00", "event": "checkpoint_evaluated", "name": "MS-4-kmeans", "split": "validation", "accuracy": 0.5454048405909798, "ce": 2.7683511806189425, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:20:54.052586+00:00", "event": "checkpoint_evaluated", "name": "MS-4-kmeans-seed-43", "split": "validation", "accuracy": 0.5424361715914982, "ce": 2.8210166575934617, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:00.874146+00:00", "event": "checkpoint_evaluated", "name": "MS-4-kmeans-seed-44", "split": "validation", "accuracy": 0.5360006804043546, "ce": 2.8564629547332716, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:07.590084+00:00", "event": "checkpoint_evaluated", "name": "MS-4-mean", "split": "validation", "accuracy": 0.5059211378952825, "ce": 3.2075739084840005, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:14.315592+00:00", "event": "checkpoint_evaluated", "name": "MS-4-positions", "split": "validation", "accuracy": 0.4993924961119751, "ce": 3.2303062444403112, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:21.032128+00:00", "event": "checkpoint_evaluated", "name": "MS-4-sampled", "split": "validation", "accuracy": 0.5045319790046656, "ce": 3.1138516206578184, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:27.781021+00:00", "event": "checkpoint_evaluated", "name": "MS-4-scaled_gaussian", "split": "validation", "accuracy": 0.5175447122861586, "ce": 3.1909404659963383, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:33.080481+00:00", "event": "checkpoint_evaluated", "name": "MS-5", "split": "validation", "accuracy": 0.43600959046137894, "ce": 4.0918187378230275, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:38.273060+00:00", "event": "checkpoint_evaluated", "name": "RATE-RVQ2-K64", "split": "validation", "accuracy": 0.49880524235355106, "ce": 2.8757550387632174, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:42.170031+00:00", "event": "checkpoint_evaluated", "name": "RATE-VQ1-K1024", "split": "validation", "accuracy": 0.33404208786936235, "ce": 5.028874988071408, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:47.121152+00:00", "event": "checkpoint_evaluated", "name": "VQ1-seed-43", "split": "validation", "accuracy": 0.3293845580611716, "ce": 5.032160669982341, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:52.272165+00:00", "event": "checkpoint_evaluated", "name": "VQ1-seed-44", "split": "validation", "accuracy": 0.29205141912908245, "ce": 5.366131879926161, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:21:57.452885+00:00", "event": "checkpoint_evaluated", "name": "RVQ-1", "split": "validation", "accuracy": 0.3380394634525661, "ce": 4.884553689299129, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:22:03.561022+00:00", "event": "checkpoint_evaluated", "name": "RVQ-2", "split": "validation", "accuracy": 0.6309899883359253, "ce": 1.9842817887177178, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:22:11.052992+00:00", "event": "checkpoint_evaluated", "name": "RVQ-3", "split": "validation", "accuracy": 0.8703829704510109, "ce": 0.641909950783118, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:22:31.781774+00:00", "event": "checkpoint_evaluated", "name": "MS-4-kmeans", "split": "test", "accuracy": 0.544300507064722, "ce": 2.812273173519124, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:22:36.409620+00:00", "event": "checkpoint_evaluated", "name": "RVQ-1", "split": "test", "accuracy": 0.33249772105742936, "ce": 4.935012515719196, "code_only_disagreements": 0}
+{"utc": "2026-12-14T17:22:38.106421+00:00", "event": "scheduled_gpu_work_complete", "remaining_seconds": 1202.4803023338318}

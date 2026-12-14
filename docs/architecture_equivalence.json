@@ -1,0 +1,37 @@
+{
+  "modules": [
+    {
+      "module": "quantiser.py",
+      "class_ast_preserved": true,
+      "normalized_ast_sha256": "3be36da48856f9a73e4fafd766abfe1371a498d73a33444130ef68b58460b5b5"
+    },
+    {
+      "module": "vqvae.py",
+      "class_ast_preserved": true,
+      "normalized_ast_sha256": "6ae7eb9e38282300f9dc1d86264ad09f5dba638ab3d157ebafcca187ab5485a1"
+    },
+    {
+      "module": "residual_quantiser.py",
+      "class_ast_preserved": true,
+      "normalized_ast_sha256": "417671cb62472d262f5239864613248c3f730b23447a36334dc3099b5f680b0e"
+    },
+    {
+      "module": "rvq_vae.py",
+      "class_ast_preserved": true,
+      "normalized_ast_sha256": "2be9f02589453473919ea62597f561f9b894a098db187fd8439b3f68b8604982"
+    },
+    {
+      "module": "multiscale_quantiser.py",
+      "class_ast_preserved": true,
+      "normalized_ast_sha256": "f1c01cf432dfdab2afd1d4186970d01dcf82ff31594810430bb68179d80f6413"
+    },
+    {
+      "module": "ms_rvq_vae.py",
+      "class_ast_preserved": true,
+      "normalized_ast_sha256": "d09e11918cf30db07045af8972525f24f438c5824163f1e5a3cede651e354022"
+    }
+  ],
+  "original_vs_release_forward_and_gradient_cases": 6,
+  "exact_forward_indices_loss_and_parameter_gradients": true,
+  "original_modules_imported": false
+}

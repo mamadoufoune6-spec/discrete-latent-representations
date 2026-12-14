@@ -1,0 +1,55 @@
+{
+  "primary_ce_learned": [
+    "VQ-1",
+    "MS-5",
+    "MS-2",
+    "MS-3",
+    "MS-4",
+    "MS-1",
+    "RVQ-2",
+    "RVQ-3"
+  ],
+  "primary_accuracy_learned": [
+    "VQ-1",
+    "MS-5",
+    "MS-2",
+    "MS-3",
+    "MS-4",
+    "MS-1",
+    "RVQ-2",
+    "RVQ-3"
+  ],
+  "primary_ce_with_lossless_ids": [
+    "VQ-1",
+    "MS-5",
+    "MS-2",
+    "MS-3",
+    "MS-4",
+    "BPE IDs (lossless reference)"
+  ],
+  "seed42_all_configurations_ce_learned": [
+    "VQ-1",
+    "MS-5",
+    "RATE-RVQ2-K64",
+    "MS-4-kmeans",
+    "RVQ-2",
+    "RVQ-3"
+  ],
+  "seed42_all_configurations_accuracy_learned": [
+    "VQ-1",
+    "MS-5",
+    "RATE-RVQ2-K64",
+    "MS-4-kmeans",
+    "RVQ-2",
+    "RVQ-3"
+  ],
+  "all_observed_runs_ce_learned": [
+    "VQ-1",
+    "MS-5",
+    "RATE-RVQ2-K64",
+    "MS-4-kmeans",
+    "RVQ-2",
+    "RVQ-3"
+  ],
+  "note": "Observed single-run points and nominal index rate, not statistical dominance or actual compressed files."
+}

@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "date": "2026-12-14",
+  "new_trained_arms": 19,
+  "reused_verified_baselines": 3,
+  "verified_validation_checkpoints": 22,
+  "final_test_models": 2,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "no_original_source_changed": true,
+  "github_push_performed": false,
+  "new_dependencies_installed": false,
+  "datasets_downloaded": false,
+  "approved_gpu_minutes": 90,
+  "study_wall_minutes": 67.95866161584854,
+  "within_conservative_88_minute_ledger": true,
+  "indices_only_prediction_disagreements": 0,
+  "figure_files": 27,
+  "note": "Study wall time includes preprocessing, evaluation, metadata and gaps; it is not pure GPU active-kernel time. Preflight used the reserved two-minute allowance.",
+  "completed_utc": "2026-12-14T17:26:02.218099+00:00"
+}

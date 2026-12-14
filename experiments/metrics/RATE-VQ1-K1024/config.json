@@ -1,0 +1,13 @@
+{
+  "name": "RATE-VQ1-K1024",
+  "family": "rvq",
+  "scales": [
+    128
+  ],
+  "seed": 42,
+  "beta": 0.25,
+  "weighting": "sum",
+  "initialization": "gaussian",
+  "codebook_size": 1024,
+  "epochs": 3
+}

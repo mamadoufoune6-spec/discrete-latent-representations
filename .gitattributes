@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.png binary
+artifacts/*.json linguist-generated=true
+experiments/metrics/** linguist-generated=true
+artifacts/*.json -text
+experiments/metrics/** -text
+experiments/reconstructed_examples/** -text

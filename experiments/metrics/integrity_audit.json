@@ -1,0 +1,122 @@
+{
+  "original_source_preserved": true,
+  "shared_initialization_and_orders_within_seeds": true,
+  "arms": [
+    {
+      "name": "MS-1",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-2",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-3",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-beta-0.1",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-beta-0.5",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-beta-1.0",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-kmeans",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-kmeans-seed-43",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-kmeans-seed-44",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-mean",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-positions",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-sampled",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-4-scaled_gaussian",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "MS-5",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "RATE-RVQ2-K64",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "RATE-VQ1-K1024",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "VQ1-seed-43",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    },
+    {
+      "name": "VQ1-seed-44",
+      "passed": true,
+      "steps": 6711,
+      "token_exposures": 6871296
+    }
+  ],
+  "failures": [],
+  "note": "Validation selection; any separately authorized final test is recorded outside training histories."
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "gradient_norms": {
+    "encoder": 0.7793750166893005,
+    "decoder": 0.1889095902442932,
+    "codebooks": [
+      0.012464144267141819
+    ]
+  },
+  "index_shapes": [
+    [
+      8,
+      128
+    ]
+  ]
+}

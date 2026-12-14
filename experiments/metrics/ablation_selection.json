@@ -1,0 +1,7 @@
+{
+  "reference": "MS-4",
+  "rule": "Minimum validation CE among the four primary MS points below 15 nominal bits/token",
+  "rationale": "Prioritize rate-distortion behavior below fixed-width BPE IDs, not maximum raw accuracy.",
+  "validation_ce": 3.243900698908504,
+  "test_opened": false
+}
