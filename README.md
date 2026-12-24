@@ -8,42 +8,44 @@ The aim of this project is to see whether residual and multiscale quantisation w
 ## Mathematical framework
 ### Vector quantisation
 We denote the encoder output and codebook as follows:
-$$
+'''math
 Z_e = E_{\theta}(x), \qquad
 \mathcal{C} = \{e_{1},\ldots,e_{K}\},
 \qquad e_k \in \mathbb{R}^{D}
-$$
+'''
 
 We define our nearest neighbour selection, process of choosing the closest or matching pairs:
-$$
+'''math
 k^{*} = \text{argmin}_{k\in\{1,\ldots,K\}} ||z_{e} - e_k||_{2}^{2}
 \qquad z_q = e_{k^*}
-$$
+'''
 We map a continous latent vector to its nearest codebook entry using euclidian distance. Then we obtain a discrete index(ID) that represents the selected embedding.
 
 ### Residual vector quantisation
 Here we define the initial residual $r_0 = z_e$ and at each quantisation stage we will encode the residual error that the previous codebook has missed.
-$$
+'''math
 q_m = \text{argmin}_{e\in\mathcal{C_m}}|| r_{m-1} - e||_{2}^{2}
 \qquad \text{Where} r_m = r_{m-1} -q_m
 \qquad
 \text{the final quantised representation is: } z_q=\sum_{m=1}^{M}q_m
-$$
+'''
 The final quantised representation is an approximation of the original vector z_e, leaving behind a remainder $r_{M} = z_e - z_q$.
 
 ### Straight through estimator
 When we try to differentiate the nearest neighbour selection due to argmin being piecewise constant we get gradient 0 almost everywhere(and undefined at boundaries) which is pointless for backpropogation. As such we use straight through estimator:
-$$
+'''math
 z_{ST}=z_e + sg(z_q - z_e)
 \qquad z_{ST}=z_q
-$$
+'''
 the stop gradient operator(sg) has properties of:
-$$
+'''math
 sg(x) = x,
 \qquad \frac{\delta sg(x)}{\delta x} = 0
-$$
+'''
 where during the forward pass sg acts as the identity hence $z_{ST}=z_q$ whereas during the back pass sg blocks gradient from flowing back hence:
-$$\qquad\frac{\delta z_{ST}}{\delta z_e} = I_D \text{ Identity matrix}$$
+'''math
+qquad\frac{\delta z_{ST}}{\delta z_e} = I_D \text{ Identity matrix}
+'''
 
 ### Training objective 
 The objective consists of 3 components of loss which is recon loss, codebook loss and commitment loss. We use cross entropy to measure reconstruction error between original token and prediction. 
