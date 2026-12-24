@@ -42,7 +42,7 @@ $$
 sg(x) = x,
 \qquad \frac{\delta sg(x)}{\delta x} = 0
 $$
-where during the forward pass sg acts as the identity hence $z_{ST}=z_e$ whereas during the back pass sg blocks gradient from flowing back hence:
+where during the forward pass sg acts as the identity hence $z_{ST}=z_q$ whereas during the back pass sg blocks gradient from flowing back hence:
 $$\qquad\frac{\delta z_{ST}}{\delta z_e} = I_D \text{ Identity matrix}$$
 
 ### Training objective 
