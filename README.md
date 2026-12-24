@@ -5,83 +5,148 @@ Discrete latent representations(which we will denote as DLR from this point onwa
 We use residual vector quantisers alongside standard vecftor quantisers as they allow for smaller codebooks where the first approximates the vector and the rest encode the residual error that the prior layer missed. Further by having multiple codebooks we can store way more combinations of embedding vectors. For example, in our default 3 codebook model we have $512\times3$ individual embeddings whilst also being able to represent $512^3$ combintations.
 
 The aim of this project is to see whether residual and multiscale quantisation would outperform standard vector quantisation on reconstruction of discrete text representations. Whilst we would also explore the relationship between representatonal capacity, codebook utilisation and reconstruction accuracy. This is preliminary work into hierachical discrete representational learning for non autoregressive language modelling(lm).
-## Mathematical framework
-### Vector quantisation
-We denote the encoder output and codebook as follows:
-'''math
-Z_e = E_{\theta}(x), \qquad
-\mathcal{C} = \{e_{1},\ldots,e_{K}\},
-\qquad e_k \in \mathbb{R}^{D}
-'''
 
-We define our nearest neighbour selection, process of choosing the closest or matching pairs:
-'''math
-k^{*} = \text{argmin}_{k\in\{1,\ldots,K\}} ||z_{e} - e_k||_{2}^{2}
-\qquad z_q = e_{k^*}
-'''
-We map a continous latent vector to its nearest codebook entry using euclidian distance. Then we obtain a discrete index(ID) that represents the selected embedding.
+## Mathematical framework
+
+### Vector quantisation
+
+We denote the encoder output and codebook as follows:
+
+```math
+\begin{aligned}
+z_e &= E_{\theta}(x) \\
+\mathcal{C} &= \{e_1,\ldots,e_K\} \\
+e_k &\in \mathbb{R}^{D}
+\end{aligned}
+```
+
+We define our nearest neighbour selection as the process of choosing the closest codebook vector:
+
+```math
+k^* = \arg\min_{k\in\{1,\ldots,K\}}
+\|z_e-e_k\|_2^2
+```
+
+```math
+z_q=e_{k^*}
+```
+
+We map a continuous latent vector to its nearest codebook entry using Euclidean distance. We then obtain a discrete index (ID) that represents the selected embedding.
 
 ### Residual vector quantisation
-Here we define the initial residual $r_0 = z_e$ and at each quantisation stage we will encode the residual error that the previous codebook has missed.
-'''math
-q_m = \text{argmin}_{e\in\mathcal{C_m}}|| r_{m-1} - e||_{2}^{2}
-\qquad \text{Where} r_m = r_{m-1} -q_m
-\qquad
-\text{the final quantised representation is: } z_q=\sum_{m=1}^{M}q_m
-'''
-The final quantised representation is an approximation of the original vector z_e, leaving behind a remainder $r_{M} = z_e - z_q$.
+
+Here we define the initial residual:
+
+```math
+r_0=z_e
+```
+
+At each quantisation stage we encode the residual error that the previous codebook has missed:
+
+```math
+q_m=\arg\min_{e\in\mathcal{C}_m}
+\|r_{m-1}-e\|_2^2
+```
+
+Where the residual is updated as:
+
+```math
+r_m=r_{m-1}-q_m
+```
+
+The final quantised representation is:
+
+```math
+z_q=\sum_{m=1}^{M}q_m
+```
+
+The final quantised representation is an approximation of the original vector, leaving behind a remainder:
+
+```math
+r_M=z_e-z_q
+```
 
 ### Straight through estimator
-When we try to differentiate the nearest neighbour selection due to argmin being piecewise constant we get gradient 0 almost everywhere(and undefined at boundaries) which is pointless for backpropogation. As such we use straight through estimator:
-'''math
-z_{ST}=z_e + sg(z_q - z_e)
-\qquad z_{ST}=z_q
-'''
-the stop gradient operator(sg) has properties of:
-'''math
-sg(x) = x,
-\qquad \frac{\delta sg(x)}{\delta x} = 0
-'''
-where during the forward pass sg acts as the identity hence $z_{ST}=z_q$ whereas during the back pass sg blocks gradient from flowing back hence:
-'''math
-qquad\frac{\delta z_{ST}}{\delta z_e} = I_D \text{ Identity matrix}
-'''
 
-### Training objective 
-The objective consists of 3 components of loss which is recon loss, codebook loss and commitment loss. We use cross entropy to measure reconstruction error between original token and prediction. 
-$$
-\mathcal{L}_{CE} =
--\frac{1}{BT}\sum_{b=1}^{B}\sum_{t=1}^{T}
-\log p_{\theta}(x_{b,t}\mid z_{q,b,t}),
-\qquad \text{ B is Batch size and T is sequence length}
-$$
+When we differentiate the nearest neighbour selection, due to argmin being piecewise constant, we obtain a gradient of zero almost everywhere (and undefined at boundaries). As such, we use the straight through estimator:
 
-Codebook loss is used to push embedding towards respective input vector:
-$$
-\mathcal{L}_{CB}^{(m)} =
-\operatorname{MSE}(\operatorname{sg}(r_{m-1}),q_m)
-$$
-The commitment loss encourages the encoder to produce
-representations that remain close to the selected embeddings.
-$$
-\mathcal{L}_{commit}^{(m)} =
-\operatorname{MSE}(r_{m-1},\operatorname{sg}(q_m))
-$$
-We combine these losses across all quantisation stages
-to obtain our overall training objective.
-$$
-\mathcal{L}_{total} =
-\mathcal{L}_{CE} +
+```math
+z_{ST}=z_e+\operatorname{sg}(z_q-z_e)
+```
+
+The stop gradient operator has the following properties:
+
+```math
+\operatorname{sg}(x)=x,
+\qquad
+\frac{\partial\operatorname{sg}(x)}{\partial x}=0
+```
+
+During the forward pass, the stop gradient operator acts as the identity, hence:
+
+```math
+z_{ST}=z_q
+```
+
+Whereas during the backward pass it blocks gradients from flowing through the quantisation correction, hence:
+
+```math
+\frac{\partial z_{ST}}{\partial z_e}=I_D
+```
+
+Where $I_D$ is the identity matrix.
+
+### Training objective
+
+The objective consists of three components: reconstruction loss, codebook loss and commitment loss. We use cross entropy to measure reconstruction error between the original token and the prediction.
+
+```math
+\mathcal{L}_{CE}
+=-\frac{1}{BT}
+\sum_{b=1}^{B}
+\sum_{t=1}^{T}
+\log p_{\phi}(x_{b,t}\mid z_{q,b,t})
+```
+
+Where $B$ is the batch size, $T$ is the sequence length and $\phi$ denotes the decoder parameters.
+
+Codebook loss is used to push embeddings towards their respective input vectors:
+
+```math
+\mathcal{L}_{CB}^{(m)}
+=
+\operatorname{MSE}
+\left(\operatorname{sg}(r_{m-1}),q_m\right)
+```
+
+The commitment loss encourages the encoder to produce representations that remain close to the selected embeddings.
+
+```math
+\mathcal{L}_{commit}^{(m)}
+=
+\operatorname{MSE}
+\left(r_{m-1},\operatorname{sg}(q_m)\right)
+```
+
+We combine these losses across all quantisation stages to obtain our overall training objective for standard RVQ.
+
+```math
+\mathcal{L}_{total}
+=
+\mathcal{L}_{CE}
++
 \sum_{m=1}^{M}
 \left(
-\mathcal{L}_{CB}^{(m)} +
+\mathcal{L}_{CB}^{(m)}
++
 \beta\mathcal{L}_{commit}^{(m)}
 \right)
-$$
-Where $\beta$ controls the contribution of the commitment
-loss, with $\beta=0.25$ in our default configuration.
-Standard vector quantisation corresponds to the special
-case where $M=1$.
+```
+
+Where $\beta$ controls the contribution of the commitment loss, with $\beta=0.25$ in our default configuration.
+
+Standard vector quantisation corresponds to the special case where $M=1$.
+
 
 ## Model Architecture
 ![VQ-VAE Architecture](artifacts/figures/vqvae_architecture.svg)
